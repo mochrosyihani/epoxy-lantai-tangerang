@@ -3,7 +3,8 @@ layout: default
 ---
 <article class="wrap prose">
   <h1>{{ page.title }}</h1>
-  <p class="meta">Diperbarui {{ page.last_modified_at | default: page.date | date: "%-d %B %Y" }}</p>
+  {% assign tgl = page.last_modified_at | default: page.date %}{% assign bulan = "Januari,Februari,Maret,April,Mei,Juni,Juli,Agustus,September,Oktober,November,Desember" | split: "," %}{% assign b = tgl | date: "%-m" | minus: 1 %}
+  <p class="meta">Diperbarui {{ tgl | date: "%-d" }} {{ bulan[b] }} {{ tgl | date: "%Y" }}</p>
   {{ content }}
   {% if page.faq %}<h2>Pertanyaan yang sering diajukan</h2>
   {% for f in page.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}{% endif %}

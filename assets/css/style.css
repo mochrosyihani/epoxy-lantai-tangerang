@@ -79,3 +79,5 @@ summary{font-weight:700;cursor:pointer}
 .prose table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .prose h2{margin-top:1.4em}
 .prose h3{margin-top:1.2em}
+article.prose{max-width:1080px}
+article.prose>*{max-width:720px}
