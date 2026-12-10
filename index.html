@@ -11,66 +11,70 @@ faq:
 ---
 <section class="hero">
   <div class="wrap">
-    <h1>Jasa Epoxy Lantai di Tangerang</h1>
-    <p>Lantai gudang, pabrik, garasi, dan ruko jadi kuat, mudah dibersihkan, dan tahan bahan kimia. Harga mulai <strong>Rp90.000/m²</strong>, konsultasi gratis lewat WhatsApp.</p>
-    <a class="btn" href="{% include wa-link.html pesan="Halo, saya ingin konsultasi dan survei epoxy lantai di Tangerang." %}">Konsultasi via WhatsApp</a>
-    <a class="btn alt" href="{{ '/harga-epoxy-lantai/' | relative_url }}">Hitung Estimasi Biaya</a>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>Pilihan ketebalan dan harga epoxy lantai</h2>
-    <p>Semakin tebal lapisan epoxy, semakin tahan terhadap beban, gesekan, dan benturan. Pilih sesuai penggunaan lantai Anda.</p>
-    <div class="grid">
-      {% for h in site.data.harga %}
-      <div class="card">
-        <h3>{{ h.nama }}</h3>
-        <div class="price">Rp{{ h.harga_m2 | divided_by: 1000 }}.000<small>/m²</small></div>
-        <p>Ketebalan {{ h.tebal }}. Cocok untuk: {{ h.cocok | downcase }}.</p>
-      </div>
-      {% endfor %}
+    <div>
+      <h1>Epoxy lantai gudang, pabrik &amp; garasi di Tangerang</h1>
+      <p class="lead">Kami pasang epoxy dari 300 sampai 1000 micron. Kirim ukuran dan foto lantai Anda lewat WhatsApp, nanti kami bantu pilih ketebalan yang pas dan jadwalkan survei.</p>
+      <a class="btn" href="{% include wa-link.html pesan="Halo, saya mau tanya epoxy lantai. Lokasi saya di " %}">Kirim foto lantai via WA</a>
+      <a class="btn polos" href="{{ '/harga-epoxy-lantai/' | relative_url }}">Hitung biaya</a>
+      <div class="telp"><span>Telepon / WhatsApp</span>{{ site.data.bisnis.telepon_tampil }}</div>
     </div>
-    <p class="note">Harga per m² untuk pekerjaan standar. Harga final disampaikan setelah survei, karena kondisi lantai (retak, lembap, berminyak) memengaruhi persiapan permukaan.</p>
-  </div>
-</section>
-
-<section class="gray">
-  <div class="wrap">
-    <h2>Kenapa memilih lantai epoxy?</h2>
-    <div class="grid">
-      <div class="card"><h3>Tahan beban dan gesekan</h3><p>Lapisan epoxy mengikat kuat ke beton sehingga tidak mudah mengelupas oleh roda troli, forklift, atau kendaraan.</p></div>
-      <div class="card"><h3>Mudah dibersihkan</h3><p>Permukaan mulus tanpa pori, sehingga debu, oli, dan tumpahan cairan cukup dilap. Cocok untuk area yang harus higienis.</p></div>
-      <div class="card"><h3>Tahan bahan kimia</h3><p>Epoxy lebih tahan terhadap oli, bensin, dan banyak bahan kimia ringan dibanding lantai beton biasa atau cat lantai biasa.</p></div>
-      <div class="card"><h3>Ruangan lebih terang dan rapi</h3><p>Permukaan yang mengilap memantulkan cahaya, dan pilihan warna bisa dipakai untuk menandai jalur atau zona kerja.</p></div>
+    <div class="papan">
+      <h2>Daftar harga per m²</h2>
+      <dl>
+      {% for h in site.data.harga %}<div class="baris"><dt>{{ h.tebal | split: " (" | first }}<small>{{ h.cocok | split: "," | first }}</small></dt><dd>Rp{{ h.harga_m2 | divided_by: 1000 }}rb</dd></div>
+      {% endfor %}</dl>
+      <p class="ket">Harga pekerjaan standar. Angka final setelah survei, tergantung kondisi beton.</p>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2>Proses pengerjaan epoxy lantai</h2>
-    <ol class="steps">
-      <li><strong>Konsultasi dan survei.</strong> Kirim luas dan foto lantai lewat WhatsApp, lalu kami jadwalkan survei untuk mengecek kondisi beton.</li>
-      <li><strong>Persiapan permukaan.</strong> Lantai digerinda dan dibersihkan dari debu, minyak, dan lapisan lama. Retakan ditambal agar epoxy menempel sempurna.</li>
-      <li><strong>Lapisan primer.</strong> Primer meresap ke pori beton dan menjadi pengikat untuk lapisan berikutnya.</li>
-      <li><strong>Lapisan utama epoxy.</strong> Epoxy diaplikasikan sesuai ketebalan yang dipilih: 300, 500, atau 1000 micron.</li>
-      <li><strong>Pengeringan dan serah terima.</strong> Lantai dibiarkan mengering sesuai waktu yang dianjurkan sebelum dipakai, lalu dicek bersama.</li>
+    <h2>Pilih ketebalan sesuai beban</h2>
+    <table>
+      <thead><tr><th>Ketebalan</th><th>Harga</th><th>Biasanya dipakai untuk</th></tr></thead>
+      <tbody>{% for h in site.data.harga %}<tr><td>{{ h.tebal }}</td><td>Rp{{ h.harga_m2 | divided_by: 1000 }}.000/m²</td><td>{{ h.cocok }}</td></tr>{% endfor %}</tbody>
+    </table>
+    <p class="kolom-teks">Patokannya sederhana: lihat beban paling berat yang lewat setiap hari. Kalau cuma orang dan mobil pribadi, 300 micron cukup. Kalau ada troli, palet, atau forklift kecil, ambil 500. Area produksi dengan mesin dan beban berat sebaiknya 1000 micron. Masih ragu? Kirim foto, kami jawab apa adanya.</p>
+  </div>
+</section>
+
+<section class="beton">
+  <div class="wrap">
+    <h2>Sebelum pasang epoxy, ini yang perlu Anda tahu</h2>
+    <div class="dua">
+      <div><h3>Beton harus kering</h3><p>Lantai yang masih lembap atau sering rembes dari bawah bikin epoxy menggelembung. Ini kami cek dulu waktu survei.</p></div>
+      <div><h3>Persiapan menentukan hasil</h3><p>Lantai digerinda dan dibersihkan dari minyak dan cat lama. Tahap ini yang paling makan waktu, tapi kalau dilewati epoxy gampang mengelupas.</p></div>
+      <div><h3>Area tidak bisa dipakai sementara</h3><p>Setelah dilapis, lantai perlu waktu kering sebelum diinjak dan dilewati kendaraan. Jadwalnya kami atur bareng supaya operasional Anda tidak terganggu lama.</p></div>
+      <div><h3>Gampang dirawat</h3><p>Cukup disapu dan dipel. Tumpahan oli atau cairan tinggal dilap karena permukaannya tidak berpori.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Cara kami bekerja</h2>
+    <ol class="langkah">
+      <li><b>1. Chat &amp; survei</b><span>Anda kirim ukuran dan foto lewat WhatsApp. Kami datang cek kondisi beton dan kirim penawaran.</span></li>
+      <li><b>2. Persiapan</b><span>Gerinda, tambal retak, bersihkan debu dan minyak.</span></li>
+      <li><b>3. Primer</b><span>Lapisan dasar yang meresap ke pori beton supaya epoxy mengikat kuat.</span></li>
+      <li><b>4. Lapisan epoxy</b><span>Dipasang sesuai ketebalan yang disepakati: 300, 500, atau 1000 micron.</span></li>
+      <li><b>5. Serah terima</b><span>Setelah kering, lantai dicek bersama sebelum dipakai.</span></li>
     </ol>
   </div>
 </section>
 
-<section class="gray">
-  <div class="wrap">
+<section class="beton">
+  <div class="wrap kolom-teks">
     <h2>Area layanan</h2>
-    <p>Kami melayani pemasangan epoxy lantai di {{ site.data.bisnis.area_layanan | join: ", " }}. Lokasi lain di sekitar Tangerang bisa ditanyakan lewat WhatsApp.</p>
+    <p>{{ site.data.bisnis.area_layanan | join: ", " }}. Di luar itu masih bisa, tanyakan dulu lewat WhatsApp.</p>
   </div>
 </section>
 
 <section>
   <div class="wrap prose">
-    <h2>Pertanyaan yang sering diajukan</h2>
+    <h2>Yang sering ditanyakan</h2>
     {% for f in page.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
-    <p style="margin-top:24px"><a class="btn" href="{% include wa-link.html pesan="Halo, saya ingin tanya soal epoxy lantai." %}">Tanya via WhatsApp</a></p>
+    <p style="margin-top:24px"><a class="btn" href="{% include wa-link.html pesan="Halo, saya mau tanya soal epoxy lantai." %}">Tanya via WhatsApp</a></p>
   </div>
 </section>

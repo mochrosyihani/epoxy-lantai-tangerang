@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% seo %}
+<link rel="preload" href="{{ '/assets/fonts/oswald.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 {% include schema-bisnis.html %}
 {% if page.url != "/" %}<script type="application/ld+json">
@@ -14,9 +15,10 @@
 </script>{% endif %}
 </head>
 <body>
+<div class="strip"><div class="wrap"><span>Melayani Tangerang, Kab. Tangerang &amp; Tangsel</span><a href="{% include wa-link.html %}">WA {{ site.data.bisnis.telepon_tampil }}</a></div></div>
 <header class="top">
   <div class="wrap nav">
-    <a class="logo" href="{{ '/' | relative_url }}">{{ site.data.bisnis.nama }}</a>
+    <a class="logo" href="{{ '/' | relative_url }}">{{ site.data.bisnis.nama }}<small>Tangerang &middot; Banten</small></a>
     <nav aria-label="Menu utama">
       <a href="{{ '/harga-epoxy-lantai/' | relative_url }}">Harga &amp; Kalkulator</a>
       <a href="{{ '/blog/' | relative_url }}">Artikel</a>
@@ -36,6 +38,6 @@
     <p><a href="{{ '/kebijakan-privasi/' | relative_url }}">Kebijakan privasi</a></p>
   </div>
 </footer>
-<a class="wa-float" href="{% include wa-link.html pesan="Halo, saya lihat website Anda dan ingin konsultasi epoxy lantai." %}" aria-label="Chat WhatsApp">WhatsApp</a>
+<a class="wa-bar" href="{% include wa-link.html pesan="Halo, saya lihat website Anda dan ingin konsultasi epoxy lantai." %}">Chat WhatsApp {{ site.data.bisnis.telepon_tampil }}</a>
 </body>
 </html>
