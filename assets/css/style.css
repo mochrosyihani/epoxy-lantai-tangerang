@@ -41,3 +41,4 @@ summary{font-weight:600;cursor:pointer}
 .foot a{color:#fff}
 .wa-float{position:fixed;right:16px;bottom:16px;background:var(--ok);color:#fff;padding:12px 18px;border-radius:30px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 @media(max-width:600px){.nav nav a{margin:0 12px 0 0}.btn.alt{margin:10px 0 0}}
+.prose table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}

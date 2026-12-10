@@ -5,6 +5,8 @@ layout: default
   <h1>{{ page.title }}</h1>
   <p class="meta">Diperbarui {{ page.last_modified_at | default: page.date | date: "%-d %B %Y" }}</p>
   {{ content }}
+  {% if page.faq %}<h2>Pertanyaan yang sering diajukan</h2>
+  {% for f in page.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}{% endif %}
   <div class="cta-box"><p>Butuh epoxy lantai di Tangerang? Hitung estimasi di <a href="{{ '/harga-epoxy-lantai/' | relative_url }}">kalkulator harga epoxy</a> atau tanya langsung.</p>
   <a class="btn" href="{% include wa-link.html pesan="Halo, saya baca artikel di website Anda dan ingin tanya soal epoxy lantai." %}">Konsultasi via WhatsApp</a></div>
 </article>
