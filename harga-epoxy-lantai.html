@@ -1,0 +1,61 @@
+---
+permalink: /harga-epoxy-lantai/
+title: Harga Epoxy Lantai per Meter di Tangerang + Kalkulator
+crumb: Harga & kalkulator
+description: Daftar harga epoxy lantai per m² di Tangerang (300, 500, 1000 micron) dan kalkulator untuk menghitung estimasi biaya lantai Anda. Kirim hasilnya ke WhatsApp.
+faq:
+  - q: Apakah harga sudah termasuk persiapan permukaan?
+    a: "Harga per m² berlaku untuk pekerjaan standar. Lantai yang retak parah, lembap, atau masih berlapis cat lama mungkin butuh pekerjaan tambahan yang disampaikan setelah survei."
+  - q: Kenapa harga final bisa berbeda dari kalkulator?
+    a: "Kalkulator memakai harga per m² dikali luas. Kondisi beton, akses lokasi, dan permintaan khusus seperti warna atau marka jalur baru bisa dipastikan saat survei."
+  - q: Bagaimana cara mendapatkan penawaran resmi?
+    a: "Tekan tombol kirim ke WhatsApp setelah menghitung, lalu kirimkan foto lantai. Kami akan menjadwalkan survei dan mengirim penawaran."
+---
+<div class="wrap prose">
+  <h1>Harga Epoxy Lantai per Meter di Tangerang</h1>
+  <p>Harga epoxy lantai kami di Tangerang mulai <strong>Rp90.000/m²</strong> untuk ketebalan 300 micron. Gunakan kalkulator di bawah untuk menghitung estimasi biaya sesuai luas lantai Anda, lalu kirim hasilnya ke WhatsApp untuk dijadwalkan survei.</p>
+
+  <h2>Daftar harga epoxy lantai</h2>
+  <table>
+    <thead><tr><th>Jenis</th><th>Ketebalan</th><th>Harga per m²</th><th>Cocok untuk</th></tr></thead>
+    <tbody>
+    {% for h in site.data.harga %}<tr><td>{{ h.nama }}</td><td>{{ h.tebal }}</td><td>Rp{{ h.harga_m2 | divided_by: 1000 }}.000</td><td>{{ h.cocok }}</td></tr>
+    {% endfor %}</tbody>
+  </table>
+
+  <h2>Kalkulator biaya epoxy lantai</h2>
+  <form class="calc" id="kalkulator" data-wa="{{ site.data.bisnis.wa }}" data-harga='{{ site.data.harga | jsonify }}' onsubmit="return false">
+    <div class="row">
+      <div><label for="k-panjang">Panjang (m)</label><input id="k-panjang" inputmode="decimal" placeholder="mis. 20"></div>
+      <div><label for="k-lebar">Lebar (m)</label><input id="k-lebar" inputmode="decimal" placeholder="mis. 15"></div>
+    </div>
+    <label for="k-luas">atau isi luas langsung (m²)</label>
+    <input id="k-luas" inputmode="decimal" placeholder="mis. 300">
+    <label for="k-jenis">Ketebalan epoxy</label>
+    <select id="k-jenis">{% for h in site.data.harga %}<option value="{{ h.id }}">{{ h.nama }} (Rp{{ h.harga_m2 | divided_by: 1000 }}.000/m²)</option>{% endfor %}</select>
+    <label for="k-lokasi">Lokasi (opsional)</label>
+    <input id="k-lokasi" placeholder="mis. Cikupa, Kab. Tangerang">
+    <div class="hasil" id="k-hasil" hidden aria-live="polite">
+      <div>Estimasi biaya</div>
+      <div class="total" id="k-total"></div>
+      <div class="note" id="k-rinci"></div>
+      <p class="note">Ini estimasi. Harga final ditentukan setelah survei kondisi lantai.</p>
+      <a class="btn" id="k-wa" href="#">Kirim estimasi ke WhatsApp</a>
+    </div>
+  </form>
+
+  <h2>Faktor yang memengaruhi biaya epoxy lantai</h2>
+  <ul>
+    <li><strong>Ketebalan lapisan.</strong> Lapisan lebih tebal memakai material lebih banyak, tetapi lebih tahan beban dan lebih awet.</li>
+    <li><strong>Kondisi beton.</strong> Lantai retak, bergelombang, lembap, atau berminyak perlu persiapan lebih lama sebelum epoxy dipasang.</li>
+    <li><strong>Lapisan lama.</strong> Cat atau epoxy lama yang mengelupas harus dikerok dan digerinda dulu.</li>
+    <li><strong>Luas area.</strong> Total biaya mengikuti luas. Untuk area kecil, tanyakan dulu ketentuan minimal pekerjaan lewat WhatsApp.</li>
+  </ul>
+
+  <h2>Cara memilih ketebalan epoxy</h2>
+  <p>Mulailah dari beban terberat yang akan lewat di atas lantai. Garasi rumah dan ruang simpan dengan lalu lintas kaki atau mobil pribadi umumnya cukup dengan 300 micron. Gudang dengan troli dan palet lebih aman memakai 500 micron. Area produksi dengan mesin dan beban berat sebaiknya 1000 micron. Jika ragu, kirim foto dan cerita penggunaan lantai Anda, kami bantu pilihkan.</p>
+
+  <h2>Pertanyaan seputar harga</h2>
+  {% for f in page.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+</div>
+<script src="{{ '/assets/js/kalkulator.js' | relative_url }}" defer></script>

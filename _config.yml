@@ -1,0 +1,16 @@
+title: Kontraktor Epoxy Lantai
+description: Jasa epoxy lantai di Tangerang untuk gudang, pabrik, garasi, dan ruko. Harga mulai Rp90.000/m², survei dan konsultasi lewat WhatsApp.
+lang: id_ID
+url: "https://mochrosyihani.github.io"
+baseurl: "/epoxy-lantai-tangerang"
+permalink: /blog/:title/
+timezone: Asia/Jakarta
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+  - scope: { path: "", type: posts }
+    values: { layout: artikel }
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

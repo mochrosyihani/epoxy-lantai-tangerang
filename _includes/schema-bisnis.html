@@ -1,0 +1,14 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "@id": "{{ site.url }}{{ site.baseurl }}/#bisnis",
+  "name": "{{ site.data.bisnis.nama }}",
+  "url": "{{ site.url }}{{ site.baseurl }}/",
+  "telephone": "{{ site.data.bisnis.telepon_schema }}",
+  "priceRange": "Rp90.000 - Rp190.000 per m²",
+  "address": {"@type": "PostalAddress", "addressLocality": "{{ site.data.bisnis.kota }}", "addressRegion": "{{ site.data.bisnis.provinsi }}", "addressCountry": "ID"},
+  "areaServed": [{% for a in site.data.bisnis.area_layanan %}{"@type": "City", "name": "{{ a }}"}{% unless forloop.last %},{% endunless %}{% endfor %}],
+  "makesOffer": [{% for h in site.data.harga %}{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "{{ h.nama }}"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": {{ h.harga_m2 }}, "priceCurrency": "IDR", "unitText": "m²"}}{% unless forloop.last %},{% endunless %}{% endfor %}]
+}
+</script>

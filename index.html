@@ -1,0 +1,76 @@
+---
+title: Jasa Epoxy Lantai Tangerang, Mulai Rp90.000/m²
+description: Kontraktor epoxy lantai di Tangerang untuk gudang, pabrik, garasi, dan ruko. Pilihan 300, 500, dan 1000 micron, harga mulai Rp90.000/m². Konsultasi via WhatsApp.
+faq:
+  - q: Berapa harga epoxy lantai per meter di Tangerang?
+    a: "Harga kami Rp90.000/m² untuk ketebalan 300 micron, Rp130.000/m² untuk 500 micron, dan Rp190.000/m² untuk 1000 micron. Harga final ditentukan setelah survei kondisi lantai."
+  - q: Ketebalan epoxy mana yang cocok untuk lantai saya?
+    a: "Untuk lalu lintas ringan seperti garasi rumah, 300 micron biasanya cukup. Gudang dan workshop dengan troli lebih cocok 500 micron. Area produksi dan beban berat sebaiknya 1000 micron."
+  - q: Area mana saja yang dilayani?
+    a: "Kami melayani Kota Tangerang, Kabupaten Tangerang, dan Tangerang Selatan. Untuk lokasi di luar area tersebut, silakan tanyakan lewat WhatsApp."
+---
+<section class="hero">
+  <div class="wrap">
+    <h1>Jasa Epoxy Lantai di Tangerang</h1>
+    <p>Lantai gudang, pabrik, garasi, dan ruko jadi kuat, mudah dibersihkan, dan tahan bahan kimia. Harga mulai <strong>Rp90.000/m²</strong>, konsultasi gratis lewat WhatsApp.</p>
+    <a class="btn" href="{% include wa-link.html pesan="Halo, saya ingin konsultasi dan survei epoxy lantai di Tangerang." %}">Konsultasi via WhatsApp</a>
+    <a class="btn alt" href="{{ '/harga-epoxy-lantai/' | relative_url }}">Hitung Estimasi Biaya</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Pilihan ketebalan dan harga epoxy lantai</h2>
+    <p>Semakin tebal lapisan epoxy, semakin tahan terhadap beban, gesekan, dan benturan. Pilih sesuai penggunaan lantai Anda.</p>
+    <div class="grid">
+      {% for h in site.data.harga %}
+      <div class="card">
+        <h3>{{ h.nama }}</h3>
+        <div class="price">Rp{{ h.harga_m2 | divided_by: 1000 }}.000<small>/m²</small></div>
+        <p>Ketebalan {{ h.tebal }}. Cocok untuk: {{ h.cocok | downcase }}.</p>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="note">Harga per m² untuk pekerjaan standar. Harga final disampaikan setelah survei, karena kondisi lantai (retak, lembap, berminyak) memengaruhi persiapan permukaan.</p>
+  </div>
+</section>
+
+<section class="gray">
+  <div class="wrap">
+    <h2>Kenapa memilih lantai epoxy?</h2>
+    <div class="grid">
+      <div class="card"><h3>Tahan beban dan gesekan</h3><p>Lapisan epoxy mengikat kuat ke beton sehingga tidak mudah mengelupas oleh roda troli, forklift, atau kendaraan.</p></div>
+      <div class="card"><h3>Mudah dibersihkan</h3><p>Permukaan mulus tanpa pori, sehingga debu, oli, dan tumpahan cairan cukup dilap. Cocok untuk area yang harus higienis.</p></div>
+      <div class="card"><h3>Tahan bahan kimia</h3><p>Epoxy lebih tahan terhadap oli, bensin, dan banyak bahan kimia ringan dibanding lantai beton biasa atau cat lantai biasa.</p></div>
+      <div class="card"><h3>Ruangan lebih terang dan rapi</h3><p>Permukaan yang mengilap memantulkan cahaya, dan pilihan warna bisa dipakai untuk menandai jalur atau zona kerja.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Proses pengerjaan epoxy lantai</h2>
+    <ol class="steps">
+      <li><strong>Konsultasi dan survei.</strong> Kirim luas dan foto lantai lewat WhatsApp, lalu kami jadwalkan survei untuk mengecek kondisi beton.</li>
+      <li><strong>Persiapan permukaan.</strong> Lantai digerinda dan dibersihkan dari debu, minyak, dan lapisan lama. Retakan ditambal agar epoxy menempel sempurna.</li>
+      <li><strong>Lapisan primer.</strong> Primer meresap ke pori beton dan menjadi pengikat untuk lapisan berikutnya.</li>
+      <li><strong>Lapisan utama epoxy.</strong> Epoxy diaplikasikan sesuai ketebalan yang dipilih: 300, 500, atau 1000 micron.</li>
+      <li><strong>Pengeringan dan serah terima.</strong> Lantai dibiarkan mengering sesuai waktu yang dianjurkan sebelum dipakai, lalu dicek bersama.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="gray">
+  <div class="wrap">
+    <h2>Area layanan</h2>
+    <p>Kami melayani pemasangan epoxy lantai di {{ site.data.bisnis.area_layanan | join: ", " }}. Lokasi lain di sekitar Tangerang bisa ditanyakan lewat WhatsApp.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap prose">
+    <h2>Pertanyaan yang sering diajukan</h2>
+    {% for f in page.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+    <p style="margin-top:24px"><a class="btn" href="{% include wa-link.html pesan="Halo, saya ingin tanya soal epoxy lantai." %}">Tanya via WhatsApp</a></p>
+  </div>
+</section>

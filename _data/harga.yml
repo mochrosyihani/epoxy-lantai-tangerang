@@ -1,0 +1,16 @@
+# Harga dari pemilik usaha (10 Des 2026). Jangan diubah tanpa konfirmasi.
+- id: "300"
+  nama: Epoxy coating 300 micron
+  tebal: 300 micron (0,3 mm)
+  harga_m2: 90000
+  cocok: Garasi rumah, ruang penyimpanan, area lalu lintas ringan
+- id: "500"
+  nama: Epoxy coating 500 micron
+  tebal: 500 micron (0,5 mm)
+  harga_m2: 130000
+  cocok: Gudang, workshop, ruko, area troli dan forklift ringan
+- id: "1000"
+  nama: Epoxy 1000 micron
+  tebal: 1000 micron (1 mm)
+  harga_m2: 190000
+  cocok: Pabrik, area produksi, lantai yang butuh permukaan lebih rata dan tahan beban
