@@ -65,13 +65,30 @@ faq:
 </section>
 
 <section class="beton">
-  <div class="wrap kolom-teks">
-    <h2>Area layanan</h2>
-    <p>{{ site.data.bisnis.area_layanan | join: ", " }}. Di luar itu masih bisa, tanyakan dulu lewat WhatsApp.</p>
+  <div class="wrap">
+    <h2>Jenis lantai yang kami kerjakan</h2>
+    <ul class="daftar-hal">
+      <li><a href="{{ '/layanan/epoxy-lantai-parkir-basement/' | relative_url }}">Parkir &amp; basement</a><span>Petak 500 micron, jalur dan ramp 1000 micron, dikerjakan per zona.</span></li>
+      <li><a href="{{ '/layanan/epoxy-lantai-ruko-toko/' | relative_url }}">Ruko, toko &amp; showroom</a><span>300 atau 500 micron, dijadwalkan supaya usaha tutup sesingkat mungkin.</span></li>
+      <li><a href="{{ '/layanan/epoxy-lantai-food-grade/' | relative_url }}">Area produksi makanan</a><span>Lantai tanpa nat dan mudah disanitasi untuk dapur produksi dan pabrik makanan.</span></li>
+      <li><a href="{{ '/layanan/epoxy-lapangan-olahraga/' | relative_url }}">Lapangan olahraga</a><span>Futsal, badminton, basket indoor, lengkap dengan garis lapangan.</span></li>
+      <li><a href="{{ '/layanan/epoxy-lantai-anti-slip/' | relative_url }}">Anti slip</a><span>Tekstur di ramp, area cuci, dan lantai berminyak.</span></li>
+      <li><a href="{{ '/layanan/lapis-ulang-epoxy-lantai/' | relative_url }}">Lapis ulang epoxy lama</a><span>Epoxy kusam atau mengelupas: dicek dulu, cukup dilapis ulang atau harus dikerok.</span></li>
+    </ul>
+    <p><a href="{{ '/layanan/' | relative_url }}">Semua layanan, termasuk gudang dan garasi</a></p>
   </div>
 </section>
 
 <section>
+  <div class="wrap kolom-teks">
+    <h2>Area layanan</h2>
+    <p>Kami melayani tiga wilayah Tangerang. Tiap halaman berisi kecamatan yang dilayani dan hal praktis yang perlu disiapkan di wilayah itu.</p>
+    <p><a class="btn polos" href="{{ '/area/kota-tangerang/' | relative_url }}">Kota Tangerang</a> <a class="btn polos" href="{{ '/area/kabupaten-tangerang/' | relative_url }}">Kabupaten Tangerang</a> <a class="btn polos" href="{{ '/area/tangerang-selatan/' | relative_url }}">Tangerang Selatan</a></p>
+    <p>Di luar itu masih bisa, tanyakan dulu lewat WhatsApp.</p>
+  </div>
+</section>
+
+<section class="beton">
   <div class="wrap prose">
     <h2>Yang sering ditanyakan</h2>
     {% for f in page.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}

@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 {% include schema-bisnis.html %}
 {% if page.url != "/" %}<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"{{ '/' | absolute_url }}"},{"@type":"ListItem","position":2,"name":{{ page.crumb | default: page.title | jsonify }},"item":"{{ page.url | absolute_url }}"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"{{ '/' | absolute_url }}"},{% if page.induk %}{"@type":"ListItem","position":2,"name":{{ page.induk | jsonify }},"item":"{{ page.induk_url | absolute_url }}"},{"@type":"ListItem","position":3,{% else %}{"@type":"ListItem","position":2,{% endif %}"name":{{ page.crumb | default: page.title | jsonify }},"item":"{{ page.url | absolute_url }}"}]}
 </script>{% endif %}
 {% if page.faq %}<script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in page.faq %}{"@type":"Question","name":{{ f.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
@@ -20,14 +20,15 @@
   <div class="wrap nav">
     <a class="logo" href="{{ '/' | relative_url }}">{{ site.data.bisnis.nama }}<small>Tangerang &middot; Banten</small></a>
     <nav aria-label="Menu utama">
-      <a href="{{ '/harga-epoxy-lantai/' | relative_url }}">Harga &amp; Kalkulator</a>
+      <a href="{{ '/layanan/' | relative_url }}">Layanan</a>
+      <a href="{{ '/harga-epoxy-lantai/' | relative_url }}">Harga</a>
       <a href="{{ '/blog/' | relative_url }}">Artikel</a>
       <a href="{{ '/kontak/' | relative_url }}">Kontak</a>
     </nav>
   </div>
 </header>
 <main>
-{% if page.url != "/" %}<nav class="wrap crumb" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Beranda</a> › {{ page.crumb | default: page.title }}</nav>{% endif %}
+{% if page.url != "/" %}<nav class="wrap crumb" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Beranda</a> › {% if page.induk %}<a href="{{ page.induk_url | relative_url }}">{{ page.induk }}</a> › {% endif %}{{ page.crumb | default: page.title }}</nav>{% endif %}
 {{ content }}
 </main>
 <footer class="foot">
@@ -35,6 +36,17 @@
     <p><strong>{{ site.data.bisnis.nama }}</strong><br>
     Melayani {{ site.data.bisnis.area_layanan | join: ", " }}, {{ site.data.bisnis.provinsi }}<br>
     WhatsApp: <a href="{% include wa-link.html %}">{{ site.data.bisnis.telepon_tampil }}</a></p>
+    <p class="kaki-link"><b>Layanan</b>
+      <a href="{{ '/layanan/epoxy-lantai-parkir-basement/' | relative_url }}">Parkir &amp; basement</a>
+      <a href="{{ '/layanan/epoxy-lantai-ruko-toko/' | relative_url }}">Ruko &amp; toko</a>
+      <a href="{{ '/layanan/epoxy-lantai-food-grade/' | relative_url }}">Area produksi makanan</a>
+      <a href="{{ '/layanan/epoxy-lapangan-olahraga/' | relative_url }}">Lapangan olahraga</a>
+      <a href="{{ '/layanan/epoxy-lantai-anti-slip/' | relative_url }}">Anti slip</a>
+      <a href="{{ '/layanan/lapis-ulang-epoxy-lantai/' | relative_url }}">Lapis ulang epoxy lama</a></p>
+    <p class="kaki-link"><b>Area</b>
+      <a href="{{ '/area/kota-tangerang/' | relative_url }}">Kota Tangerang</a>
+      <a href="{{ '/area/tangerang-selatan/' | relative_url }}">Tangerang Selatan</a>
+      <a href="{{ '/area/kabupaten-tangerang/' | relative_url }}">Kabupaten Tangerang</a></p>
     <p><a href="{{ '/kebijakan-privasi/' | relative_url }}">Kebijakan privasi</a></p>
   </div>
 </footer>
