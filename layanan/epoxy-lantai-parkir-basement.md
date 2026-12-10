@@ -22,7 +22,7 @@ faq:
   - q: Apakah parkir harus ditutup total selama pengerjaan?
     a: "Tidak harus. Area dibagi per zona atau per lantai, lalu kendaraan dialihkan ke zona lain. Urutan zona kami susun bersama pengelola gedung sebelum mulai."
   - q: Apakah lantai epoxy parkir jadi licin saat basah?
-    a: "Permukaan epoxy yang mengilap memang bisa licin saat basah. Untuk ramp dan area yang sering terkena air hujan dari ban, lapisan bisa diberi tekstur anti-slip. Kebutuhan dan biayanya kami sampaikan setelah survei."
+    a: "Permukaan epoxy yang mengilap memang bisa licin saat basah. Untuk ramp dan area yang sering terkena air hujan dari ban, lapisan diberi tekstur anti slip. Kebutuhan dan biayanya kami sampaikan setelah survei."
   - q: Basement kami sering lembap. Apakah tetap bisa di-epoxy?
     a: "Bisa atau tidaknya tergantung sumber lembapnya. Kalau air naik dari bawah pelat atau dinding rembes, sumbernya harus ditangani dulu. Kami cek kelembapan beton saat survei dan akan bilang terus terang jika belum layak dilapis."
 ---
@@ -43,7 +43,7 @@ Satu area parkir jarang butuh satu ketebalan yang sama di semua titik. Yang mene
 | --- | --- | --- |
 | Petak parkir mobil | 500 micron | Mobil masuk, berhenti, keluar. Beban roda tidak terus-menerus. |
 | Jalur sirkulasi, area putar | 500 atau 1000 micron | Dilewati semua mobil, ada gesekan saat berbelok. |
-| Ramp dan pintu masuk | 1000 micron, plus tekstur | Gesekan rem paling besar dan sering basah dari ban. |
+| Ramp dan pintu masuk | 1000 micron, plus tekstur anti slip | Gesekan rem paling besar dan sering basah dari ban. |
 | Parkir motor | 500 micron | Beban ringan, tapi standar samping bisa menekan titik kecil. |
 
 Dengan pembagian seperti ini, biaya tidak membengkak karena lapisan tebal hanya dipasang di tempat yang memang membutuhkannya. Penjelasan umum soal pilihan micron ada di artikel ketebalan epoxy di bagian bawah halaman ini.
@@ -54,7 +54,7 @@ Misalnya basement 600 m²: 450 m² petak parkir dengan 500 micron dan 150 m² ja
 
 - 450 m² × Rp130.000 = Rp58.500.000
 - 150 m² × Rp190.000 = Rp28.500.000
-- **Estimasi: Rp87.000.000**, belum termasuk perbaikan retak besar, tekstur anti-slip di ramp, atau marka jalur.
+- **Estimasi: Rp87.000.000**, belum termasuk perbaikan retak besar, tekstur [anti slip]({{ '/layanan/epoxy-lantai-anti-slip/' | relative_url }}) di ramp, atau marka jalur.
 
 Ini hitungan contoh, bukan penawaran. Angka sebenarnya bergantung pada kondisi beton yang kami lihat saat survei.
 

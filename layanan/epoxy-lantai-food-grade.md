@@ -8,7 +8,7 @@ induk: Layanan
 induk_url: /layanan/
 label: Layanan
 layanan_nama: Epoxy lantai food grade untuk area produksi makanan dan minuman
-description: Epoxy lantai untuk dapur produksi, pabrik makanan, minuman, dan ruang bersih di Tangerang. Lantai tanpa nat, sudut lengkung ke dinding, mudah disanitasi. Harga mulai Rp130.000/m².
+description: Epoxy lantai untuk dapur produksi, pabrik makanan, minuman, dan ruang bersih di Tangerang. Lantai tanpa nat, tidak menyerap cairan, mudah disanitasi. Harga mulai Rp130.000/m².
 saran: "500,1000"
 saran_untuk: area produksi makanan
 pesan_wa: "Halo, saya mau tanya epoxy lantai untuk area produksi makanan. Luasnya kira-kira ... m², lokasinya di "
@@ -34,7 +34,7 @@ Epoxy lantai food grade dipakai di dapur produksi, pabrik makanan dan minuman, r
 Lantai di area produksi makanan tidak cukup sekadar terlihat bersih. Auditor dan tim QC biasanya memperhatikan hal-hal ini:
 
 - **Tidak ada nat dan sela.** Nat keramik menyimpan sisa makanan, air, dan bakteri. Lapisan epoxy menyatu tanpa sambungan.
-- **Sudut lantai ke dinding.** Sudut 90° sulit dibersihkan. Pertemuan lantai dan dinding bisa dibuat melengkung (coving) supaya kotoran tidak mengendap. Kebutuhan ini dihitung terpisah per meter lari saat survei.
+- **Sudut lantai ke dinding.** Sudut 90° sulit dibersihkan. Banyak auditor meminta pertemuan lantai dan dinding dibuat melengkung (coving) supaya kotoran tidak mengendap. Jika audit Anda mensyaratkannya, sampaikan saat menghubungi kami supaya bisa dibahas sebelum penawaran.
 - **Kemiringan ke saluran.** Lantai yang sering dicuci harus mengalirkan air ke floor drain, bukan menggenang. Kalau kemiringan beton lama tidak cukup, perlu perbaikan dulu sebelum dilapis.
 - **Tahan bahan pembersih.** Sabun, desinfektan, dan cairan sanitasi dipakai setiap hari. Epoxy tahan terhadap sebagian besar bahan pembersih umum.
 
@@ -56,7 +56,7 @@ Untuk titik bermasalah seperti di atas, kami akan beri tahu dan menyarankan pili
 | Dapur produksi, ruang olah dengan troli | 500 atau 1000 micron | Rp130.000 / Rp190.000 |
 | Area mesin, cuci rutin, tumpahan setiap hari | 1000 micron | Rp190.000 |
 
-Contoh: dapur produksi 120 m² dengan 1000 micron = 120 × Rp190.000 = **Rp22.800.000**, belum termasuk coving, perbaikan kemiringan lantai, atau pembongkaran keramik lama.
+Contoh: dapur produksi 120 m² dengan 1000 micron = 120 × Rp190.000 = **Rp22.800.000**, belum termasuk pekerjaan sudut dinding, tekstur [anti slip]({{ '/layanan/epoxy-lantai-anti-slip/' | relative_url }}) di area cuci, perbaikan kemiringan lantai, atau pembongkaran keramik lama.
 
 ## Persiapan sebelum survei
 

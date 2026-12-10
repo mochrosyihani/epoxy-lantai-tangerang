@@ -7,7 +7,7 @@ induk: Layanan
 induk_url: /layanan/
 label: Layanan
 layanan_nama: Epoxy lantai ruko, toko, dan showroom
-description: Epoxy lantai untuk ruko, toko, showroom, bengkel, dan kafe di Tangerang. Pilihan warna, pengerjaan di luar jam buka, mulai Rp90.000/m². Kirim foto lantai via WhatsApp.
+description: Epoxy lantai untuk ruko, toko, showroom, bengkel, dan kafe di Tangerang. Pengerjaan di luar jam buka, mulai Rp90.000/m². Kirim foto lantai via WhatsApp.
 saran: "300,500"
 saran_untuk: ruko dan toko
 pesan_wa: "Halo, saya mau tanya epoxy lantai ruko/toko. Luasnya kira-kira ... m², lokasinya di "
@@ -21,8 +21,8 @@ faq:
     a: "Untuk ruko satu lantai ukuran umum, biasanya perlu tutup beberapa hari karena lantai harus kering sebelum dipakai. Kalau toko tidak bisa tutup, area bisa dibagi dua dan dikerjakan bergantian. Kami bahas pilihannya saat survei."
   - q: Lantai ruko saya keramik. Apakah bisa langsung di-epoxy?
     a: "Bisa dalam beberapa kondisi, asalkan keramik masih menempel kuat dan tidak kopong. Permukaan keramik harus dikasarkan dan nat diratakan dulu. Keramik yang sudah banyak kopong sebaiknya dibongkar. Ini kami cek saat survei."
-  - q: Warna apa saja yang tersedia?
-    a: "Warna umum seperti abu-abu, hijau, biru, krem, dan merah bata biasanya tersedia. Kirim contoh warna yang Anda mau, nanti kami cek ketersediaannya di produk yang dipakai."
+  - q: Bisa pilih warna?
+    a: "Kirim contoh warna yang Anda inginkan lewat WhatsApp. Kami cek warna yang tersedia untuk produk yang akan dipakai dan menyampaikannya sebelum penawaran."
   - q: Ruko dua atau tiga lantai, apakah semua lantai harus di-epoxy?
     a: "Tidak harus. Banyak pemilik hanya melapis lantai dasar yang dipakai usaha, sedangkan lantai atas dibiarkan. Harga dihitung dari luas yang dikerjakan saja."
 ---
@@ -33,7 +33,7 @@ Epoxy lantai ruko dan toko cocok untuk usaha yang lantainya dilewati pembeli set
 - **Toko dan minimarket.** Lantai mulus tanpa nat, mudah dipel, tidak ada sela tempat kotoran menumpuk.
 - **Showroom motor dan mobil.** Lantai mengilap membuat unit terlihat bersih. Noda oli dari kendaraan tinggal dilap.
 - **Bengkel di ruko.** Tumpahan oli dan bensin tidak meresap ke beton. Untuk bengkel, kami sarankan 500 micron karena ada dongkrak, alat berat, dan gesekan.
-- **Kafe, barbershop, studio.** Banyak yang memilih epoxy karena tampilan polos ala industrial dan pilihan warnanya.
+- **Kafe, barbershop, studio.** Banyak yang memilih epoxy karena tampilan polos ala industrial tanpa garis nat.
 - **Ruko untuk gudang kecil atau tempat stok online shop.** Lantai tidak berdebu, jadi barang dan kardus tetap bersih.
 
 ## Ketebalan dan perkiraan biaya untuk ukuran ruko umum
@@ -58,8 +58,8 @@ Yang paling sering ditanyakan pemilik toko adalah berapa hari harus tutup. Jawab
 
 Kalau Anda punya tanggal buka toko atau acara yang tidak bisa digeser, sebut di awal. Kami cocokkan jadwal mundur dari tanggal itu.
 
-<p class="catatan"><strong>Soal licin:</strong> epoxy mengilap bisa licin saat basah, terutama di depan pintu masuk ketika hujan. Untuk teras dan pintu depan, bicarakan pilihan tekstur anti-slip atau keset lebar dengan kami.</p>
+<p class="catatan"><strong>Soal licin:</strong> epoxy mengilap bisa licin saat basah, terutama di depan pintu masuk ketika hujan. Untuk teras dan pintu depan, bisa diberi tekstur <a href="{{ '/layanan/epoxy-lantai-anti-slip/' | relative_url }}">anti slip</a> hanya di bagian itu.</p>
 
 ## Yang perlu dikirim
 
-Ukuran lantai yang mau dilapis, foto lantai saat ini, jenis usaha di ruko tersebut, dan lokasinya. Kalau sudah punya warna pilihan, kirim juga contohnya.
+Ukuran lantai yang mau dilapis, foto lantai saat ini, jenis usaha di ruko tersebut, dan lokasinya. Kalau sudah punya warna yang diinginkan, kirim juga contohnya.
