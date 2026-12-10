@@ -14,3 +14,5 @@ defaults:
   - scope: { path: "", type: posts }
     values: { layout: artikel }
 exclude: [README.md, Gemfile, Gemfile.lock, vendor]
+webmaster_verifications:
+  google: UXsvU8G4_Be0ZnTZS81UPNFD3ZdSRHlzf6wXTgP9eKE
