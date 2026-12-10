@@ -81,3 +81,27 @@ summary{font-weight:700;cursor:pointer}
 .prose h3{margin-top:1.2em}
 article.prose{max-width:1080px}
 article.prose>*{max-width:720px}
+/* halaman layanan & area: teks lebar kiri, papan harga sempit di kanan */
+.halaman{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:start;padding-top:8px;padding-bottom:48px}
+.isi{max-width:720px}
+.isi h1{font-size:clamp(30px,5vw,46px);margin:.2em 0 .45em}
+.isi h2{margin-top:1.4em}
+.isi table{display:block;overflow-x:auto}
+.label{display:inline-block;margin:14px 0 0;background:var(--hitam);color:var(--kuning);font-family:Oswald,sans-serif;text-transform:uppercase;font-size:14px;letter-spacing:.06em;padding:3px 9px}
+.samping{position:sticky;top:16px;margin-top:22px}
+.samping h2{margin-top:0}
+.samping .btn{display:block;text-align:center;margin-top:14px}
+.papan .disarankan{border-left:6px solid var(--kuning);padding-left:10px;margin-left:-16px;background:#fffbea}
+.catatan{border-left:6px solid var(--hitam);background:var(--beton);padding:12px 16px;margin:20px 0}
+.terkait{border-top:2px solid var(--hitam);margin-top:36px;padding-top:6px}
+.terkait ul{padding-left:20px}
+.daftar-hal{list-style:none;padding:0;margin:0;border-top:2px solid var(--hitam)}
+.daftar-hal li{display:grid;grid-template-columns:260px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--garis)}
+.daftar-hal a{font-family:Oswald,sans-serif;text-transform:uppercase;font-size:20px;color:var(--hitam)}
+.kaki-link a{margin-right:14px;display:inline-block}
+.kaki-link b{display:block;color:#fff}
+@media(max-width:860px){
+ .halaman{grid-template-columns:1fr;gap:8px}
+ .samping{position:static;margin-top:0}
+ .daftar-hal li{grid-template-columns:1fr;gap:2px}
+}

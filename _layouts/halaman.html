@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{% assign saran = page.saran | default: "" %}
+<div class="wrap halaman">
+  <article class="isi">
+    {% if page.label %}<p class="label">{{ page.label }}</p>{% endif %}
+    <h1>{{ page.judul | default: page.title }}</h1>
+    {{ content }}
+    {% if page.faq %}<h2>Pertanyaan yang sering diajukan</h2>
+    {% for f in page.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}{% endif %}
+    {% if page.terkait %}<div class="terkait"><h2>Baca juga</h2><ul>
+    {% for t in page.terkait %}{% if t.post %}{% for p in site.posts %}{% assign nm = p.path | split: "/" | last | remove: ".md" %}{% if nm == t.post %}<li><a href="{{ p.url | relative_url }}">{{ t.teks | default: p.title }}</a></li>{% endif %}{% endfor %}{% else %}<li><a href="{{ t.url | relative_url }}">{{ t.teks }}</a></li>{% endif %}{% endfor %}
+    </ul></div>{% endif %}
+  </article>
+  <aside class="papan samping" aria-label="Harga per meter persegi">
+    <h2>Harga per m²</h2>
+    <dl>
+    {% for h in site.data.harga %}<div class="baris{% if saran contains h.id %} disarankan{% endif %}"><dt>{{ h.tebal | split: " (" | first }}{% if saran contains h.id %}<small>Disarankan untuk {{ page.saran_untuk | default: "area ini" }}</small>{% endif %}</dt><dd>Rp{{ h.harga_m2 | divided_by: 1000 }}rb</dd></div>
+    {% endfor %}</dl>
+    <p class="ket">Angka final setelah survei. <a href="{{ '/harga-epoxy-lantai/' | relative_url }}">Hitung luas lantai Anda di kalkulator</a>.</p>
+    <a class="btn" href="{% include wa-link.html pesan=page.pesan_wa %}">Kirim foto lantai via WA</a>
+  </aside>
+</div>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Service","name":{{ page.layanan_nama | default: page.title | jsonify }},"serviceType":"Pelapisan epoxy lantai","provider":{"@id":"{{ site.url }}{{ site.baseurl }}/#bisnis"},"url":"{{ page.url | absolute_url }}","areaServed":[{% assign ar = page.area_schema | default: site.data.bisnis.area_layanan %}{% for a in ar %}{"@type":"AdministrativeArea","name":{{ a | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],"offers":{"@type":"AggregateOffer","priceCurrency":"IDR","lowPrice":90000,"highPrice":190000,"unitText":"m²"}}
+</script>
