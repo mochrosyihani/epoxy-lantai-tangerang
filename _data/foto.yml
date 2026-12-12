@@ -357,26 +357,23 @@ lantai-selasar-abu-tua-saluran:
   alt: "Selasar semi terbuka berlantai abu-abu tua dengan saluran air berpenutup kisi"
   ket: "Selasar semi terbuka berlantai abu-abu tua."
 
-# Gambar ilustrasi dari kolase kiriman Iyan (12 Des 2026). Bukan foto proyek: tidak tampil di galeri.
-ilustrasi-epoxy-lantai-garasi:
-  grup: ilustrasi
-  ilustrasi: true
+# Dari kolase kiriman Iyan (12 Des 2026); Iyan konfirmasi ini proyeknya sendiri.
+epoxy-lantai-garasi-rumah:
+  grup: otomotif
   w: 579
   h: 853
   alt: "Garasi rumah dengan lantai epoxy abu-abu mengilap dan sebuah mobil MPV abu-abu terparkir"
   ket: "Garasi rumah dengan lantai epoxy abu-abu mengilap."
 
-ilustrasi-epoxy-lantai-showroom:
-  grup: ilustrasi
-  ilustrasi: true
+epoxy-lantai-showroom-mobil:
+  grup: otomotif
   w: 690
   h: 422
   alt: "Showroom mobil berdinding kaca dengan lantai epoxy abu-abu mengilap dan tiga mobil berjajar"
   ket: "Showroom mobil dengan lantai epoxy abu-abu mengilap."
 
-ilustrasi-epoxy-lantai-bengkel:
-  grup: ilustrasi
-  ilustrasi: true
+epoxy-lantai-bengkel-mobil:
+  grup: otomotif
   w: 690
   h: 423
   alt: "Bengkel mobil dengan lantai epoxy abu-abu, garis kuning, dan beberapa lift mobil berwarna biru"
