@@ -9,7 +9,7 @@ faq:
     a: "Area yang terkena sinar matahari langsung dari kaca depan bisa menguning lebih cepat. Lapisan atas yang lebih tahan UV atau kaca berlapis film bisa membantu."
   - q: "Warna apa yang cocok untuk lantai showroom?"
     a: "Abu-abu muda dan abu-abu sedang paling sering dipilih karena netral dan tidak bersaing dengan warna kendaraan. Warna sangat gelap memperlihatkan debu dan goresan lebih jelas."
-image: /assets/img/proyek/epoxy-lantai-lorong-panjang.jpg
+image: /assets/img/proyek/epoxy-lantai-ruang-motif-marmer.jpg
 ---
 Lantai showroom harus tampil rapi dan mengilap, tetapi juga tahan ban kendaraan yang keluar-masuk dan sepatu pengunjung setiap hari. Epoxy cocok untuk kebutuhan ini karena permukaannya utuh tanpa nat, memantulkan cahaya, dan mudah dibersihkan. Untuk area pajang mobil, **500 micron** umumnya cukup. Area yang terkena sinar matahari dari kaca depan perlu perhatian khusus agar tidak cepat menguning.
 
@@ -52,7 +52,7 @@ Lantai mengilap bisa licin bila basah, misalnya saat hujan di dekat pintu masuk.
 
 Pasir yang terbawa sepatu menimbulkan goresan halus yang terlihat di lantai mengilap. Keset di pintu dan penyapuan rutin sangat membantu. Pasang alas di bawah kaki rak, standee, dan meja.
 
-{% include foto.html id="epoxy-lantai-lorong-panjang" ket="Foto dari proyek lorong kami (bukan showroom): permukaan epoxy yang mengilap memantulkan cahaya lampu." %}
+{% include foto.html id="epoxy-lantai-ruang-motif-marmer" ket="Lantai epoxy motif marmer dari proyek kami (bukan showroom). Motif dan warna khusus seperti ini bisa dibahas saat survei." %}
 
 ## Memilih warna
 
@@ -62,6 +62,8 @@ Pasir yang terbawa sepatu menimbulkan goresan halus yang terlihat di lantai meng
 - **Hitam atau sangat gelap:** terlihat mewah, tetapi debu, goresan, dan bekas air paling jelas.
 
 Pertimbangkan juga marka garis untuk petak pajang dan jalur kendaraan.
+
+{% include foto.html id="epoxy-lantai-lorong-motif-marmer" ket="Lorong bermotif marmer dengan urat keemasan, dari proyek kami." %}
 
 ## Estimasi biaya
 

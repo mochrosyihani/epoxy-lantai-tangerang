@@ -39,6 +39,8 @@ Epoxy standar dibuat rata dan mengilap supaya mudah dibersihkan. Di ruangan keri
 - **Dapur dan area produksi** yang sering terkena tumpahan minyak atau air.
 - **Area mesin** yang meneteskan oli.
 
+{% include foto.html id="epoxy-ramp-parkir-hijau-alur" ket="Ramp parkir yang permukaannya kami buat beralur melintang." %}
+
 ## Pilihan tingkat kekasaran
 
 Tidak ada satu tekstur yang cocok untuk semua tempat. Makin kasar makin aman, tapi makin sulit dibersihkan.

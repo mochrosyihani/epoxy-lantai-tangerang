@@ -17,6 +17,8 @@ Sebagai gambaran umum, epoxy lantai biasanya **bisa diinjak setelah sekitar 24 j
 
 Epoxy tidak mengering seperti cat biasa yang pelarutnya menguap. Epoxy mengeras karena reaksi kimia antara resin dan pengeras. Reaksi ini dimulai begitu keduanya dicampur dan terus berjalan selama beberapa hari. Permukaan bisa terasa kering dalam hitungan jam, tetapi lapisan di bawahnya belum mencapai kekerasan penuh.
 
+{% include foto.html id="epoxy-lantai-lorong-biru-rol" ket="Lorong yang baru saja dilapis; rol masih tergeletak di ujung lantai. Pada tahap ini lantai belum boleh diinjak." %}
+
 ## Tahapan dari basah sampai keras penuh
 
 | Tahap | Gambaran waktu umum | Yang boleh dilakukan |

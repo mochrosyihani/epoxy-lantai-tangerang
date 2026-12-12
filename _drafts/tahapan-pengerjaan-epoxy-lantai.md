@@ -43,11 +43,15 @@ Sisa debu gerinda disapu dan disedot sampai bersih. Debu yang tertinggal menjadi
 
 Primer adalah lapisan pertama yang meresap ke pori-pori beton. Fungsinya menjadi pengikat antara beton dan lapisan berikutnya. Primer dipasang tipis dan dibiarkan mengeras sesuai petunjuk produk sebelum lanjut.
 
+{% include foto.html id="epoxy-lantai-biru-muda-batas-pengerjaan" ket="Lantai yang baru dilapis di sebelah area yang belum dikerjakan. Pita pembatas menjaga orang tidak menginjak lapisan basah." %}
+
 ## 6. Lapisan utama
 
 Lapisan utama dipasang sesuai ketebalan yang dipilih: 300, 500, atau 1000 micron. Untuk lapisan yang lebih tebal, pemasangan bisa dilakukan dalam beberapa lapis. Pada tahap ini juga ditambahkan warna, marka jalur, atau permukaan bertekstur bila disepakati.
 
 Campuran resin dan pengeras harus memakai perbandingan yang tepat dan dipasang sebelum campurannya mulai mengeras. Karena itu, material dicampur sedikit demi sedikit, tidak sekaligus.
+
+{% include foto.html id="pengerjaan-epoxy-lantai-ruang-luas" ket="Lapisan utama di ruangan luas saat masih basah." %}
 
 ## 7. Masa pengeringan
 

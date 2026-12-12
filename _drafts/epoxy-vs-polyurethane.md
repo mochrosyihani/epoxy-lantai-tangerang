@@ -38,6 +38,8 @@ Setiap produk punya sifat masing-masing. Tabel di atas adalah gambaran umum, dan
 
 Untuk kebanyakan gudang dan garasi di dalam bangunan, sistem epoxy dengan ketebalan yang sesuai sudah memadai. Panduan ketebalan ada di artikel [ketebalan epoxy lantai]({% post_url 2026-12-10-ketebalan-epoxy-lantai %}).
 
+{% include foto.html id="lantai-selasar-abu-tua-saluran" ket="Selasar semi terbuka yang terkena cahaya dan percikan hujan dari samping. Untuk area seperti ini, jenis lapisan kami tentukan saat survei." %}
+
 ## Kapan polyurethane layak dipertimbangkan
 
 - **Area yang terkena sinar matahari** dari jendela, pintu besar, atau atap transparan, sehingga epoxy berisiko menguning.

@@ -27,6 +27,8 @@ Lantai beton polos punya beberapa masalah yang biasanya makin terasa seiring wak
 
 Lapisan epoxy menutup pori-pori beton, sehingga permukaan menjadi rapat, rata, dan mudah dibersihkan. Lantai juga lebih terang karena memantulkan cahaya lampu.
 
+{% include foto.html id="epoxy-lantai-abu-muda-garis-kuning" %}
+
 ## Memilih ketebalan untuk gudang
 
 | Kondisi gudang | Ketebalan yang disarankan | Harga per m² |

@@ -31,6 +31,8 @@ Lantai epoxy cukup dibersihkan dengan **sapu atau mop debu setiap hari** dan **d
 
 Untuk area luas, mesin scrubber lantai dengan pad yang lembut bisa dipakai. Pilih pad yang tidak terlalu kasar.
 
+{% include foto.html id="epoxy-lantai-ruang-cuci-biru-muda" ket="Ruang cuci dengan saluran air memanjang. Lantai tanpa nat seperti ini cukup dipel lalu dibilas ke saluran." %}
+
 ## Mengatasi noda yang sering muncul
 
 | Noda | Cara membersihkan |

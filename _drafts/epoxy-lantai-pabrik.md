@@ -40,6 +40,8 @@ Karena itu, lantai pabrik jarang cocok memakai satu ketebalan untuk semua area. 
 
 Pembagian akhir dibuat setelah survei, karena tiap pabrik punya alur kerja yang berbeda.
 
+{% include foto.html id="epoxy-lantai-pabrik-zona-merah-tiang" ket="Zona merah di sekitar tiang dan kandang kawat, dibedakan dari lantai produksi biru muda." %}
+
 ## Kebutuhan khusus di lantai pabrik
 
 ### Marka jalur dan zona
@@ -49,6 +51,8 @@ Warna dan garis bisa dipakai untuk menandai jalur forklift, jalur pejalan kaki, 
 ### Area basah dan licin
 
 Area yang sering terkena air, oli, atau cairan pendingin bisa licin bila permukaannya terlalu halus. Untuk area seperti ini, tanyakan pilihan permukaan bertekstur.
+
+{% include foto.html id="epoxy-lantai-ruang-pompa-pipa" ket="Ruang pompa juga bagian dari pabrik yang sering terlupa: lantainya kami lapisi sampai ke bawah pipa dan katup." %}
 
 ### Bahan kimia
 

@@ -40,6 +40,8 @@ Lantai di area produksi makanan tidak cukup sekadar terlihat bersih. Auditor dan
 - **Kemiringan ke saluran.** Lantai yang sering dicuci harus mengalirkan air ke floor drain, bukan menggenang. Kalau kemiringan beton lama tidak cukup, perlu perbaikan dulu sebelum dilapis.
 - **Tahan bahan pembersih.** Sabun, desinfektan, dan cairan sanitasi dipakai setiap hari. Epoxy tahan terhadap sebagian besar bahan pembersih umum.
 
+{% include foto.html id="epoxy-lantai-dapur-abu-kulkas" ket="Dapur berlantai epoxy abu-abu dengan kulkas stainless." %}
+
 ## Batas epoxy yang perlu Anda tahu sebelum memutuskan
 
 Kami lebih suka menyampaikan ini di awal daripada Anda kecewa setelah lantai jadi:
@@ -61,6 +63,8 @@ Untuk titik bermasalah seperti di atas, kami akan beri tahu dan menyarankan pili
 | Area mesin, cuci rutin, tumpahan setiap hari | 1000 micron | Rp190.000 |
 
 Contoh: dapur produksi 120 m² dengan 1000 micron = 120 × Rp190.000 = **Rp22.800.000**, belum termasuk pekerjaan sudut dinding, tekstur [anti slip]({{ '/layanan/epoxy-lantai-anti-slip/' | relative_url }}) di area cuci, perbaikan kemiringan lantai, atau pembongkaran keramik lama.
+
+{% include foto.html id="epoxy-lantai-ruang-cuci-biru-muda" %}
 
 ## Persiapan sebelum survei
 

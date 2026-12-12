@@ -22,6 +22,8 @@ Lantai epoxy perlu dibuat **anti slip** bila sering terkena air, oli, atau caira
 
 Bila lantai Anda selalu kering, seperti gudang barang kering atau ruang kantor, permukaan halus biasanya sudah cukup dan lebih mudah dibersihkan.
 
+{% include foto.html id="epoxy-ramp-parkir-hijau-alur" ket="Ramp parkir yang kami kerjakan: permukaannya dibuat beralur melintang, bukan halus seperti lantai datar di sekitarnya." %}
+
 ## Cara kerja epoxy anti slip
 
 Setelah lapisan epoxy dipasang dan masih basah, butiran ditaburkan merata di atasnya. Setelah mengeras, butiran yang tidak menempel dibersihkan, lalu dilapisi lagi dengan epoxy agar butirannya terkunci. Ukuran butiran dan jumlah lapisan penutup menentukan seberapa kasar hasil akhirnya.

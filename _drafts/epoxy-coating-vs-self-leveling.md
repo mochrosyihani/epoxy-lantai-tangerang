@@ -50,6 +50,8 @@ Self leveling adalah campuran epoxy yang lebih kental dan dipasang lebih tebal. 
 
 Paket kami dibedakan berdasarkan ketebalan lapisan, yaitu 300 micron (Rp90.000/m²), 500 micron (Rp130.000/m²), dan 1000 micron (Rp190.000/m²). Secara umum, ketebalan 300 dan 500 micron masuk kisaran coating. Untuk paket 1000 micron, sistem pemasangan yang paling sesuai kami tentukan setelah melihat kondisi lantai saat survei. Panduan memilih ketebalan ada di artikel [ketebalan epoxy lantai]({% post_url 2026-12-10-ketebalan-epoxy-lantai %}).
 
+{% include foto.html id="epoxy-lantai-bangunan-hangar-abu" ket="Bangunan besar berpintu hangar dengan lantai abu-abu mengilap, dari proyek kami." %}
+
 ## Cara memilih
 
 Jawab tiga pertanyaan ini:

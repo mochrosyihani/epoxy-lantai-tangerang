@@ -51,6 +51,8 @@ Perbandingan resin dan pengeras yang tidak tepat, pengadukan yang kurang rata, a
 
 Lapisan tipis yang dilewati forklift dan roda keras setiap hari akan aus dan terangkat lebih cepat. Ketebalan harus sesuai dengan beban terberat. Lihat panduannya di artikel [ketebalan epoxy lantai]({% post_url 2026-12-10-ketebalan-epoxy-lantai %}).
 
+{% include foto.html id="epoxy-lantai-biru-tepi-undakan" ket="Tepi lapisan di sisi lantai yang ditinggikan. Tepi seperti ini perlu dikerjakan rapat supaya tidak menjadi titik awal terkelupas." %}
+
 ## Cara memperbaiki epoxy yang mengelupas
 
 1. **Cari penyebabnya dulu.** Perbaikan tanpa tahu penyebab biasanya hanya bertahan sebentar, terutama bila masalahnya lembap dari bawah.

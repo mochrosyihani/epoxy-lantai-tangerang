@@ -52,6 +52,8 @@ Epoxy bukan pilihan yang tepat untuk semua lantai. Beberapa hal ini sebaiknya di
 
 Penjelasan cara memilih ada di artikel [ketebalan epoxy lantai]({% post_url 2026-12-10-ketebalan-epoxy-lantai %}). Untuk penggunaan khusus, baca juga [epoxy lantai gudang]({% post_url 2026-12-10-epoxy-lantai-gudang %}) dan [epoxy lantai garasi rumah]({% post_url 2026-12-10-epoxy-lantai-garasi %}).
 
+{% include foto.html id="epoxy-lantai-3d-motif-pantai" ket="Selain warna polos, epoxy juga bisa dibuat bermotif, seperti lantai 3D bermotif pantai dari proyek kami ini." %}
+
 ## Kapan sebaiknya tidak memakai epoxy?
 
 - Lantai yang selalu lembap atau sering tergenang karena air dari dalam tanah, sebelum sumber lembapnya diatasi.
