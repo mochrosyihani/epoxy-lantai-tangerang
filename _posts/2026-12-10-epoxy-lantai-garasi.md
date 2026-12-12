@@ -10,11 +10,11 @@ faq:
     a: "Sebagai gambaran umum, epoxy biasanya bisa diinjak setelah sekitar 24 jam, dan mobil sebaiknya baru masuk setelah beberapa hari. Waktu pastinya tergantung produk dan suhu, dan disampaikan saat survei."
   - q: "Apakah lantai keramik garasi bisa dilapisi epoxy?"
     a: "Bisa dalam kondisi tertentu, tetapi persiapannya berbeda dengan beton karena permukaan keramik licin dan ada nat. Kirim foto lantai garasi Anda agar bisa dicek dulu."
-image: /assets/img/proyek/epoxy-lantai-biru-batas-beton.jpg
+image: /assets/img/proyek/epoxy-lantai-garasi-rumah.jpg
 ---
 Epoxy lantai garasi rumah membuat lantai beton tidak berdebu, tahan tetesan oli, dan mudah dibersihkan. Untuk garasi mobil dan motor pribadi, ketebalan **300 micron** umumnya sudah cukup, dengan harga Rp90.000/m² di Tangerang. Garasi satu mobil ukuran 3 × 6 meter estimasinya sekitar **Rp1,6 juta**, sebelum survei.
 
-{% include foto.html id="epoxy-lantai-biru-batas-beton" ket="Foto dari proyek kami di ruangan lain (bukan garasi): kiri sudah dilapis epoxy, kanan bawah masih beton polos. Bedanya permukaan tertutup dan beton terbuka terlihat jelas." %}
+{% include foto.html id="epoxy-lantai-garasi-rumah" %}
 
 ## Kenapa garasi cocok di-epoxy?
 
