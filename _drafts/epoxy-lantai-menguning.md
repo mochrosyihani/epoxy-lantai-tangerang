@@ -9,6 +9,7 @@ faq:
     a: "Tidak bisa dikembalikan dengan pembersih. Cara memperbaikinya adalah melapisi ulang permukaan, idealnya dengan lapisan atas yang lebih tahan UV."
   - q: "Apakah epoxy di dalam ruangan juga bisa menguning?"
     a: "Bisa, terutama di dekat jendela, pintu besar, atau atap transparan, dan di bawah lampu tertentu. Di area yang jauh dari sinar matahari, perubahannya biasanya jauh lebih lambat."
+image: /assets/img/proyek/epoxy-lantai-lorong-sempit-biru.jpg
 ---
 Epoxy lantai menguning terutama karena **sinar ultraviolet (UV)** dari matahari. Sinar ini perlahan mengubah struktur resin di permukaan sehingga warnanya bergeser ke kuning dan kilapnya berkurang. Panas dan beberapa bahan kimia juga bisa mempercepatnya. Perubahan ini paling terlihat pada **warna terang dan epoxy bening**. Cara mencegahnya adalah menjauhkan epoxy dari sinar matahari langsung, memilih warna yang tepat, dan memakai lapisan atas yang lebih tahan UV di area yang terpapar.
 
@@ -29,6 +30,8 @@ Beberapa pembersih keras dan bahan kimia proses bisa meninggalkan noda kekuninga
 ### 4. Karakter produk
 
 Setiap produk epoxy punya ketahanan warna yang berbeda. Epoxy bening dan epoxy warna terang menunjukkan perubahan paling jelas.
+
+{% include foto.html id="epoxy-lantai-lorong-sempit-biru" ket="Lantai epoxy biru di lorong dalam ruangan. Perubahan warna lebih mudah dicek di bagian yang terkena cahaya." %}
 
 ## Cara membedakan menguning dan kotor
 

@@ -1,0 +1,161 @@
+# Foto proyek asli dari Iyan (Des 2026). Alt = apa yang terlihat di foto, tanpa klaim lokasi atau bahan.
+epoxy-lantai-gudang-rak-barang:
+  grup: gudang
+  w: 709
+  h: 945
+  alt: "Lantai gudang epoxy abu-abu mengilap di antara rak barang, dengan area hijau bergaris kuning dan zebra cross putih"
+  ket: "Gudang dengan rak barang: lantai abu-abu, area hijau bergaris kuning, dan zebra cross putih."
+
+epoxy-lantai-gudang-zebra-cross:
+  grup: gudang
+  w: 709
+  h: 945
+  alt: "Lantai gudang epoxy abu-abu di depan pintu besar, dengan zebra cross putih dan petak hijau bergaris kuning"
+  ket: "Jalur keluar-masuk barang di depan pintu gudang, ditandai zebra cross dan petak hijau."
+
+epoxy-lantai-gudang-jalur-hijau:
+  grup: gudang
+  w: 709
+  h: 945
+  alt: "Jalur hijau bergaris kuning di lantai gudang epoxy abu-abu, di samping rak dan tumpukan kardus"
+  ket: "Jalur hijau bergaris kuning di samping rak gudang."
+
+epoxy-lantai-gudang-marka-kuning:
+  grup: gudang
+  w: 900
+  h: 600
+  alt: "Lantai gudang epoxy abu-abu dengan garis kuning, petak hijau, dan zebra cross di antara palet dan mesin"
+  ket: "Marka kuning dan petak hijau memisahkan area palet dari jalur lewat."
+
+epoxy-lantai-gudang-lorong-rak:
+  grup: gudang
+  w: 900
+  h: 600
+  alt: "Lorong gudang di antara rak dengan lantai epoxy abu-abu, zebra cross putih, dan petak hijau bergaris kuning"
+  ket: "Lorong di antara rak gudang dengan zebra cross dan petak hijau."
+
+epoxy-lantai-gudang-area-palet:
+  grup: gudang
+  w: 709
+  h: 945
+  alt: "Zebra cross putih di lantai gudang epoxy abu-abu, di depan tumpukan kardus di atas palet dan hand pallet"
+  ket: "Zebra cross di depan area tumpukan barang di atas palet."
+
+epoxy-lantai-gudang-pintu-samping:
+  grup: gudang
+  w: 709
+  h: 945
+  alt: "Lantai gudang epoxy abu-abu mengilap dengan area hijau bergaris kuning di depan pintu samping"
+  ket: "Area hijau bergaris kuning di depan pintu samping gudang."
+
+epoxy-lantai-gudang-mezzanine:
+  grup: gudang
+  w: 709
+  h: 945
+  alt: "Lantai gudang epoxy abu-abu dengan petak hijau bergaris kuning di bawah mezzanine bertangga kuning dan rak besi"
+  ket: "Lantai abu-abu dan petak hijau di bawah mezzanine gudang."
+
+epoxy-lantai-industri-hijau-kuning-lengkung:
+  grup: industri
+  w: 709
+  h: 945
+  alt: "Lantai epoxy hijau dengan area kuning berbentuk lengkung di ruang kerja industri berpintu kayu"
+  ket: "Lantai hijau dengan area kuning melengkung di ruang kerja industri."
+
+epoxy-lantai-industri-hijau-kuning-pintu:
+  grup: industri
+  w: 709
+  h: 945
+  alt: "Lantai epoxy hijau mengilap dengan jalur kuning di depan pintu-pintu ruang kerja industri"
+  ket: "Lantai hijau dan jalur kuning di depan pintu ruang kerja."
+
+epoxy-lantai-industri-hijau-kuning-tangga:
+  grup: industri
+  w: 709
+  h: 945
+  alt: "Lantai epoxy kuning dan hijau di bawah tangga besi berpagar kuning di bangunan industri"
+  ket: "Area kuning dan hijau di bawah tangga besi."
+
+epoxy-lantai-dapur-biru:
+  grup: dapur
+  w: 900
+  h: 1200
+  alt: "Lantai dapur usaha dilapis epoxy biru mengilap di antara dua dinding biru"
+  ket: "Lantai dapur usaha yang dilapis epoxy biru."
+
+epoxy-lantai-dapur-area-luas:
+  grup: dapur
+  w: 900
+  h: 1200
+  alt: "Lantai dapur usaha dilapis epoxy biru, berbatasan dengan lantai keramik krem, dengan tirai plastik dan cerobong hisap di latar"
+  ket: "Dapur usaha: area biru sudah dilapis epoxy, lantai keramik krem di depannya tidak dilapis."
+
+epoxy-lantai-dapur-batas-keramik:
+  grup: dapur
+  w: 900
+  h: 1200
+  alt: "Sudut dapur yang dilapis epoxy biru, berbatasan langsung dengan lantai keramik krem yang tidak dilapis"
+  ket: "Batas antara lantai epoxy biru dan lantai keramik di sudut dapur."
+
+epoxy-lantai-dapur-tirai-plastik:
+  grup: dapur
+  w: 900
+  h: 1200
+  alt: "Lantai epoxy biru mengilap di lorong dapur dengan tirai plastik dan alat pemadam api di dinding"
+  ket: "Lorong dapur berlapis epoxy biru, dengan tirai plastik di pintunya."
+
+epoxy-lantai-biru-batas-beton:
+  grup: ruang
+  w: 709
+  h: 945
+  alt: "Lantai ruangan dilapis epoxy biru, berbatasan dengan beton polos yang belum dilapis"
+  ket: "Batas lapisan epoxy biru dengan beton polos yang belum dilapis."
+
+epoxy-lantai-biru-saluran-air:
+  grup: ruang
+  w: 709
+  h: 945
+  alt: "Lantai epoxy biru mengilap di ruangan berdinding biru dengan saluran air memanjang di lantai"
+  ket: "Lantai epoxy biru dengan saluran air memanjang."
+
+epoxy-lantai-biru-saluran-kisi:
+  grup: ruang
+  w: 709
+  h: 945
+  alt: "Lantai epoxy biru mengilap dengan saluran air berpenutup kisi di tengah ruangan"
+  ket: "Lantai epoxy biru dengan saluran berpenutup kisi."
+
+epoxy-lantai-biru-pipa-undakan:
+  grup: ruang
+  w: 709
+  h: 945
+  alt: "Lantai epoxy biru yang dilapis sampai ke undakan dan pinggir dinding, di bawah pipa kuning"
+  ket: "Lapisan epoxy biru sampai ke undakan dan pinggir dinding."
+
+epoxy-lantai-lorong-biru-muda:
+  grup: lorong
+  w: 709
+  h: 945
+  alt: "Lorong panjang berdinding putih dengan lantai epoxy biru muda mengilap"
+  ket: "Lorong panjang dengan lantai epoxy biru muda."
+
+epoxy-lantai-lorong-panjang:
+  grup: lorong
+  w: 709
+  h: 945
+  alt: "Lantai epoxy biru muda memantulkan lampu di lorong panjang berjendela"
+  ket: "Lantai epoxy biru muda di lorong berjendela."
+
+epoxy-lantai-lorong-biru-tua:
+  grup: lorong
+  w: 900
+  h: 1200
+  alt: "Lorong dengan lantai epoxy biru tua mengilap dan saluran pembuangan di tengah, menuju ruangan bertirai plastik"
+  ket: "Lorong berlapis epoxy biru tua dengan saluran pembuangan."
+
+epoxy-lantai-lorong-sempit-biru:
+  grup: lorong
+  w: 709
+  h: 945
+  alt: "Lorong sempit dengan lantai epoxy biru mengilap di antara dinding panel"
+  ket: "Lorong sempit berlapis epoxy biru."

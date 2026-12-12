@@ -9,6 +9,7 @@ faq:
     a: "Area yang dikerjakan harus kosong dan tidak dilewati sampai epoxy cukup keras. Untuk ruko bertingkat, pengerjaan bisa dibagi per lantai atau dilakukan saat toko libur."
   - q: "Apakah lantai ruko yang berkeramik bisa di-epoxy?"
     a: "Bisa dalam kondisi tertentu, bila keramiknya masih menempel kuat. Keramik yang kopong atau retak perlu dibongkar dulu."
+image: /assets/img/proyek/epoxy-lantai-dapur-biru.jpg
 ---
 Lantai ruko yang dipakai untuk **toko dan kantor** umumnya cukup dengan epoxy **300 micron** (Rp90.000/m²). Ruko yang dipakai sebagai **gudang, bengkel, atau tempat troli lewat** sebaiknya memakai **500 micron** (Rp130.000/m²). Karena ruko biasanya bertingkat dan dipakai untuk usaha sehari-hari, kunci utamanya adalah pembagian per lantai dan jadwal yang tidak mengganggu jam buka.
 
@@ -23,6 +24,8 @@ Lantai ruko yang dipakai untuk **toko dan kantor** umumnya cukup dengan epoxy **
 | Usaha makanan rumahan | Air, minyak, pembersihan rutin | 300 atau 500 micron, pertimbangkan anti slip |
 
 Satu ruko bisa memakai ketebalan berbeda per lantai. Misalnya, lantai dasar untuk gudang dan bongkar barang memakai 500 micron, sedangkan lantai atas untuk kantor memakai 300 micron. Panduan lengkap ada di artikel [ketebalan epoxy lantai]({% post_url 2026-12-10-ketebalan-epoxy-lantai %}).
+
+{% include foto.html id="epoxy-lantai-dapur-biru" ket="Lantai dapur usaha yang kami lapisi epoxy biru. Banyak ruko memakai lantai belakangnya sebagai dapur atau gudang kecil seperti ini." %}
 
 ## Hal khusus di lantai ruko
 

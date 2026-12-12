@@ -1,0 +1,20 @@
+---
+title: Foto Proyek Epoxy Lantai
+description: Foto asli hasil pekerjaan epoxy lantai kami di gudang, area industri, dapur usaha, dan lorong. Lantai abu-abu bermarka, hijau-kuning, dan biru.
+permalink: /foto-proyek/
+crumb: Foto proyek
+image: /assets/img/proyek/epoxy-lantai-gudang-rak-barang.jpg
+---
+{% assign grup = "gudang|Gudang,industri|Area kerja industri,dapur|Dapur usaha,ruang|Ruangan dengan saluran air,lorong|Lorong" | split: "," %}
+<div class="wrap galeri-hal">
+  <h1>Foto proyek</h1>
+  <p class="kolom-teks">Semua foto di halaman ini diambil dari pekerjaan kami sendiri, bukan gambar contoh dari internet. Lokasi dan nama klien tidak kami cantumkan. Mau lihat lantai yang mirip dengan punya Anda? <a href="{% include wa-link.html pesan="Halo, saya lihat foto proyek di website. Saya mau tanya untuk lantai " %}">Tanya lewat WhatsApp</a>, kami kirim foto lain yang lebih dekat dengan kebutuhan Anda.</p>
+  {% for g in grup %}{% assign gp = g | split: "|" %}
+  <h2>{{ gp[1] }}</h2>
+  <div class="galeri">
+  {% for f in site.data.foto %}{% if f[1].grup == gp[0] %}<figure{% if f[1].w > f[1].h %} class="lebar"{% endif %}><img src="{{ '/assets/img/proyek/' | append: f[0] | append: '.jpg' | relative_url }}" alt="{{ f[1].alt }}" width="{{ f[1].w }}" height="{{ f[1].h }}" loading="lazy" decoding="async"><figcaption>{{ f[1].ket }}</figcaption></figure>
+  {% endif %}{% endfor %}
+  </div>
+  {% endfor %}
+  <p class="catatan">Ketebalan dan harga tiap lantai berbeda menurut kondisi beton dan beban. Lihat <a href="{{ '/harga-epoxy-lantai/' | relative_url }}">harga dan kalkulator</a> atau <a href="{{ '/layanan/' | relative_url }}">daftar layanan</a>.</p>
+</div>

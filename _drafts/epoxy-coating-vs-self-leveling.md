@@ -9,6 +9,7 @@ faq:
     a: "Self leveling umumnya lebih mahal karena lapisannya lebih tebal dan materialnya lebih banyak. Sistem yang tepat ditentukan oleh beban dan kondisi lantai, bukan oleh harga saja."
   - q: "Apakah self leveling bisa meratakan lantai yang miring?"
     a: "Self leveling meratakan ketidakrataan kecil di permukaan, bukan kemiringan lantai atau beda tinggi yang besar. Lantai yang sangat bergelombang perlu diperbaiki dulu."
+image: /assets/img/proyek/epoxy-lantai-industri-hijau-kuning-pintu.jpg
 ---
 Epoxy coating dan epoxy self leveling sama-sama lapisan epoxy di atas beton. Bedanya ada pada ketebalan dan cara pasang. **Epoxy coating** dipasang tipis dengan roller dan mengikuti bentuk permukaan beton. **Epoxy self leveling** dituang lebih tebal dan diratakan, sehingga hasilnya lebih rata, lebih halus, dan lebih tahan beban. Pilihan di antara keduanya ditentukan oleh beban yang lewat dan seberapa rata lantai yang Anda butuhkan.
 
@@ -31,6 +32,8 @@ Self leveling adalah campuran epoxy yang lebih kental dan dipasang lebih tebal. 
 **Kelebihan:** lebih tahan beban dan benturan, menutupi ketidakrataan kecil, tampilan lebih rapi.
 
 **Batasan:** biaya lebih tinggi, pengerjaan lebih lama, dan permukaan yang halus bisa licin saat basah.
+
+{% include foto.html id="epoxy-lantai-industri-hijau-kuning-pintu" ket="Lantai epoxy hijau dengan jalur kuning di ruang kerja industri. Foto ini sebagai gambaran hasil, bukan contoh salah satu sistem tertentu." %}
 
 ## Perbandingan langsung
 

@@ -1,0 +1,1 @@
+{% assign f = site.data.foto[include.id] %}<figure class="foto"><img src="{{ '/assets/img/proyek/' | append: include.id | append: '.jpg' | relative_url }}" alt="{{ f.alt }}" width="{{ f.w }}" height="{{ f.h }}" loading="lazy" decoding="async"><figcaption>{{ include.ket | default: f.ket }} <span>Foto proyek kami.</span></figcaption></figure>

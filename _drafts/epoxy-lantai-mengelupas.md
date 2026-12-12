@@ -9,6 +9,7 @@ faq:
     a: "Bisa bila kerusakannya terbatas dan penyebabnya jelas. Bagian yang lepas dikerok, digerinda, lalu dilapisi ulang. Bila penyebabnya lembap dari bawah, tambalan akan lepas lagi sebelum sumber lembapnya diatasi."
   - q: "Kenapa epoxy menggelembung?"
     a: "Gelembung sering muncul karena uap air atau udara dari dalam beton yang terdorong ke atas saat epoxy mengeras, atau karena beton masih lembap saat dilapisi."
+image: /assets/img/proyek/epoxy-lantai-biru-pipa-undakan.jpg
 ---
 Epoxy lantai mengelupas hampir selalu karena ikatannya dengan beton lemah. Penyebab paling umum adalah **persiapan permukaan yang kurang** (beton tidak digerinda, berdebu, atau berminyak) dan **beton yang lembap**. Penyebab lain antara lain lapisan lama yang tidak diangkat, campuran yang salah, dan beban yang melebihi kemampuan lapisan. Kabar baiknya, sebagian besar penyebab ini bisa dicegah sejak awal.
 
@@ -57,6 +58,8 @@ Lapisan tipis yang dilewati forklift dan roda keras setiap hari akan aus dan ter
 3. **Gerinda dan bersihkan area itu.** Perlakukan seperti pengerjaan baru: buka pori-pori beton, buang debu, bersihkan minyak.
 4. **Pasang primer dan lapisan baru.** Sambungan dengan lapisan lama dirapikan agar tidak menjadi titik lemah.
 5. **Bila kerusakan luas,** pengangkatan seluruh lapisan dan pengerjaan ulang sering lebih awet dibanding menambal di banyak titik.
+
+{% include foto.html id="epoxy-lantai-biru-pipa-undakan" ket="Tepi, sudut, dan undakan adalah titik yang paling sering mulai terkelupas, jadi bagian ini dikerjakan teliti sampai rapat ke dinding." %}
 
 ## Cara mencegahnya sejak awal
 

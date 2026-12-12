@@ -9,6 +9,7 @@ faq:
     a: "Bisa dalam kondisi tertentu dengan sistem primer yang dirancang untuk beton lembap, tetapi sumber lembapnya tetap harus dicari. Bila air terus naik dari tanah, lapisan apa pun berisiko terangkat."
   - q: "Berapa lama beton baru harus menunggu?"
     a: "Patokan umum yang sering dipakai adalah sekitar 28 hari setelah pengecoran, lalu tetap dicek kelembapannya sebelum dilapisi."
+image: /assets/img/proyek/epoxy-lantai-biru-batas-beton.jpg
 ---
 Beton yang lembap adalah salah satu penyebab utama epoxy **menggelembung dan mengelupas**. Uap air yang naik dari dalam beton mendorong lapisan epoxy dari bawah. Karena itu kelembapan lantai harus dicek sebelum pengerjaan. Cara paling sederhana adalah **uji plastik selama 24 jam**. Bila beton terbukti lembap, sumber lembapnya perlu dicari dan diatasi sebelum epoxy dipasang.
 
@@ -24,6 +25,8 @@ Epoxy membentuk lapisan rapat yang tidak bisa ditembus uap air. Bila beton di ba
 - **Kebocoran pipa** di bawah atau di dalam lantai.
 - **Taman atau saluran di dekat bangunan** yang membuat tanah di sekitar selalu basah.
 - **Lantai yang baru dicuci atau terkena banjir.**
+
+{% include foto.html id="epoxy-lantai-biru-batas-beton" ket="Beton polos (kanan bawah) di samping bagian yang sudah dilapis epoxy. Kondisi beton seperti ini dicek dulu sebelum dilapis." %}
 
 ## Cara mengecek kelembapan beton
 

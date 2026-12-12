@@ -9,8 +9,11 @@ faq:
     a: "Kurang disarankan untuk area yang terkena sinar matahari langsung. Epoxy umumnya bisa menguning dan kusam bila terus terkena sinar UV. Untuk area terbuka, tanyakan pilihan lapisan atas yang sesuai saat survei."
   - q: "Berapa lama lantai epoxy bertahan?"
     a: "Umurnya sangat tergantung pada ketebalan, beban, cara perawatan, dan mutu persiapan lantai. Lapisan yang sesuai dengan beban dan dipasang di atas beton yang dipersiapkan dengan benar akan jauh lebih awet."
+image: /assets/img/proyek/epoxy-lantai-gudang-mezzanine.jpg
 ---
 Lantai epoxy adalah lapisan resin yang dipasang di atas lantai beton. Resin ini terdiri dari dua komponen, yaitu resin dan pengeras (hardener), yang dicampur di lokasi lalu mengeras menjadi lapisan keras, rapat, dan tanpa sambungan. Hasilnya lantai yang tidak berdebu, mudah dibersihkan, dan lebih tahan gesekan dibanding beton polos. Epoxy banyak dipakai di gudang, pabrik, workshop, dan garasi.
+
+{% include foto.html id="epoxy-lantai-gudang-mezzanine" ket="Contoh lantai epoxy di gudang: permukaan rapat tanpa nat dan mengilap." %}
 
 ## Bedanya dengan cat lantai biasa
 
@@ -35,6 +38,8 @@ Epoxy bukan pilihan yang tepat untuk semua lantai. Beberapa hal ini sebaiknya di
 - **Kurang cocok terkena matahari langsung.** Sinar UV bisa membuat epoxy menguning dan kusam.
 - **Area harus ditutup sementara.** Lantai tidak bisa dipakai selama epoxy mengeras, biasanya dari sehari sampai beberapa hari tergantung bebannya.
 - **Bisa tergores.** Benda tajam yang diseret atau beban yang jatuh bisa meninggalkan goresan, terutama pada lapisan tipis.
+
+{% include foto.html id="epoxy-lantai-dapur-tirai-plastik" %}
 
 ## Di mana lantai epoxy cocok dipakai?
 

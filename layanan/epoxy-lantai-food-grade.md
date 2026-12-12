@@ -29,6 +29,8 @@ faq:
 ---
 Epoxy lantai food grade dipakai di dapur produksi, pabrik makanan dan minuman, ruang kemas, dan gudang bahan baku karena permukaannya rapat tanpa nat, tidak menyerap cairan, dan mudah disanitasi. Untuk area dengan troli dan pencucian rutin, kami biasanya menyarankan **500 micron (Rp130.000/m²)**. Area mesin berat dan tumpahan setiap hari lebih aman dengan **1000 micron (Rp190.000/m²)**.
 
+{% include foto.html id="epoxy-lantai-dapur-tirai-plastik" ket="Dapur usaha yang kami lapisi epoxy biru: lantai menyatu tanpa nat sampai ke pinggir dinding." %}
+
 ## Kenapa lantai area makanan butuh perlakuan khusus
 
 Lantai di area produksi makanan tidak cukup sekadar terlihat bersih. Auditor dan tim QC biasanya memperhatikan hal-hal ini:
@@ -47,6 +49,8 @@ Kami lebih suka menyampaikan ini di awal daripada Anda kecewa setelah lantai jad
 - **Benturan keras.** Benda logam berat yang jatuh berulang di satu titik bisa membuat lapisan gompal.
 
 Untuk titik bermasalah seperti di atas, kami akan beri tahu dan menyarankan pilihan lain, termasuk tidak melapis titik itu dengan epoxy.
+
+{% include foto.html id="epoxy-lantai-lorong-biru-tua" ket="Lorong berlapis epoxy biru tua dengan saluran pembuangan di tengah lantai." %}
 
 ## Pembagian ketebalan dan contoh hitungan
 

@@ -51,6 +51,8 @@ Tidak ada satu tekstur yang cocok untuk semua tempat. Makin kasar makin aman, ta
 
 Saat survei kami lihat kemiringan, jenis cairan yang sering tumpah, dan alas kaki atau roda yang lewat, lalu menyarankan tingkat yang paling masuk akal.
 
+{% include foto.html id="epoxy-lantai-biru-saluran-kisi" ket="Ruangan dengan saluran air seperti ini termasuk area yang sering basah. Lapisan di foto ini permukaannya mengilap tanpa tekstur; tekstur anti slip bisa ditambahkan di titik seperti ini." %}
+
 ## Hanya di titik yang perlu
 
 Cara yang paling hemat dan paling nyaman dipakai adalah membuat anti slip **hanya di titik berisiko**, sedangkan sisanya tetap halus. Contoh di area parkir: petak parkir tetap halus, ramp dan jalur turunan bertekstur. Contoh di dapur produksi: area cuci dan depan kompor bertekstur, ruang kemas tetap halus.

@@ -9,6 +9,7 @@ faq:
     a: "Boleh dengan sikat berbulu lembut atau sedang. Hindari sabut kawat dan sikat yang sangat kasar karena bisa meninggalkan goresan halus."
   - q: "Kenapa lantai epoxy tampak kusam setelah dipel?"
     a: "Sering karena sisa sabun atau pembersih yang terlalu pekat dan tidak dibilas. Sisa ini meninggalkan lapisan tipis yang membuat lantai kusam dan lebih licin."
+image: /assets/img/proyek/epoxy-lantai-biru-saluran-kisi.jpg
 ---
 Lantai epoxy cukup dibersihkan dengan **sapu atau mop debu setiap hari** dan **dipel dengan air plus pembersih ber-pH netral** secara berkala. Tumpahan oli dan cairan sebaiknya segera dilap. Hindari sabut kawat, pembersih asam yang keras, dan sabun yang terlalu pekat. Dengan kebiasaan sederhana ini, lantai epoxy tetap mengilap dan lebih awet.
 
@@ -17,6 +18,8 @@ Lantai epoxy cukup dibersihkan dengan **sapu atau mop debu setiap hari** dan **d
 1. **Sapu atau mop debu.** Pasir dan kerikil kecil yang terinjak bekerja seperti amplas dan meninggalkan goresan halus. Membuangnya setiap hari adalah perawatan terpenting.
 2. **Lap tumpahan segera.** Epoxy tahan banyak cairan, tetapi tumpahan yang dibiarkan lama lebih sulit dibersihkan dan bisa meninggalkan noda.
 3. **Untuk gudang dan pabrik,** mesin penyapu atau penyedot debu industri membantu menjaga area luas tetap bersih.
+
+{% include foto.html id="epoxy-lantai-biru-saluran-kisi" ket="Lantai epoxy biru di ruangan dengan saluran berpenutup kisi. Kotoran di sela kisi perlu ikut dibersihkan saat mengepel." %}
 
 ## Pembersihan mingguan
 

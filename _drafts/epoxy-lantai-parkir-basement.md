@@ -9,6 +9,7 @@ faq:
     a: "Untuk parkir mobil pribadi, 300 sampai 500 micron umumnya dipakai. Jalur keluar-masuk dan area putar yang paling sering dilewati sebaiknya memakai lapisan yang lebih tebal."
   - q: "Bagaimana dengan ramp basement?"
     a: "Ramp sebaiknya dibuat bertekstur anti slip karena miring dan sering terkena air dari ban mobil saat hujan."
+image: /assets/img/proyek/epoxy-lantai-gudang-marka-kuning.jpg
 ---
 Lantai parkir basement bisa dilapisi epoxy agar tidak berdebu, lebih terang, dan mudah dibersihkan. Tetapi basement punya tantangan khusus: **rembesan air dari tanah**, **ramp yang licin saat hujan**, dan **lalu lintas kendaraan yang tidak bisa dihentikan lama**. Untuk mobil pribadi, ketebalan 300 sampai 500 micron umumnya dipakai, dengan ramp dibuat bertekstur.
 
@@ -44,6 +45,8 @@ Tetesan oli dan debu rem menumpuk di petak parkir. Epoxy membuat noda ini mudah 
 | Jalur sirkulasi dan area putar | 500 micron |
 | Ramp | 500 micron dengan tekstur anti slip |
 | Area kendaraan berat atau loading | 1000 micron |
+
+{% include foto.html id="epoxy-lantai-gudang-marka-kuning" ket="Foto dari proyek gudang kami (bukan basement): garis kuning, petak hijau, dan zebra cross dibuat menyatu dengan lapisan epoxy." %}
 
 ## Marka parkir dan penunjuk arah
 
