@@ -9,9 +9,11 @@ faq:
     a: "Epoxy tahan terhadap oli dan banyak cairan bengkel, terutama bila tumpahan segera dibersihkan. Pelarut kuat yang dibiarkan lama bisa merusak permukaan, jadi tumpahan sebaiknya tidak dibiarkan."
   - q: "Apakah lantai bengkel epoxy licin kena oli?"
     a: "Permukaan halus bisa licin bila ada oli atau air. Area kerja dan area cuci di bengkel sebaiknya memakai tekstur anti slip."
-image: /assets/img/proyek/epoxy-lantai-gudang-zebra-cross.jpg
+image: /assets/img/proyek/ilustrasi-epoxy-lantai-bengkel.jpg
 ---
 Lantai bengkel adalah salah satu lantai yang paling berat pemakaiannya: oli menetes setiap hari, dongkrak menekan satu titik, alat berat jatuh, dan area cuci selalu basah. Untuk **bengkel motor**, epoxy **500 micron** umumnya dipakai. Untuk **bengkel mobil** dengan dongkrak buaya, lift, dan alat berat, **1000 micron** di area kerja lebih aman. Area kerja dan area cuci sebaiknya dibuat bertekstur agar tidak licin.
+
+{% include foto.html id="ilustrasi-epoxy-lantai-bengkel" %}
 
 ## Kenapa bengkel cocok memakai epoxy
 

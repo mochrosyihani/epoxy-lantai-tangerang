@@ -9,9 +9,11 @@ faq:
     a: "Area yang terkena sinar matahari langsung dari kaca depan bisa menguning lebih cepat. Lapisan atas yang lebih tahan UV atau kaca berlapis film bisa membantu."
   - q: "Warna apa yang cocok untuk lantai showroom?"
     a: "Abu-abu muda dan abu-abu sedang paling sering dipilih karena netral dan tidak bersaing dengan warna kendaraan. Warna sangat gelap memperlihatkan debu dan goresan lebih jelas."
-image: /assets/img/proyek/epoxy-lantai-ruang-motif-marmer.jpg
+image: /assets/img/proyek/ilustrasi-epoxy-lantai-showroom.jpg
 ---
 Lantai showroom harus tampil rapi dan mengilap, tetapi juga tahan ban kendaraan yang keluar-masuk dan sepatu pengunjung setiap hari. Epoxy cocok untuk kebutuhan ini karena permukaannya utuh tanpa nat, memantulkan cahaya, dan mudah dibersihkan. Untuk area pajang mobil, **500 micron** umumnya cukup. Area yang terkena sinar matahari dari kaca depan perlu perhatian khusus agar tidak cepat menguning.
+
+{% include foto.html id="ilustrasi-epoxy-lantai-showroom" %}
 
 ## Kenapa showroom memilih epoxy
 
