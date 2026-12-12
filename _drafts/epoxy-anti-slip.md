@@ -9,6 +9,7 @@ faq:
     a: "Sedikit lebih sulit, karena kotoran bisa tertahan di tekstur. Makin kasar teksturnya, makin perlu sikat saat membersihkan. Karena itu tingkat kekasaran dipilih sesuai kebutuhan, tidak dibuat sekasar mungkin."
   - q: "Apakah seluruh lantai harus anti slip?"
     a: "Tidak harus. Tekstur bisa dipasang hanya di area yang sering basah atau miring, seperti ramp, area cuci, dan pintu masuk, sementara area lain tetap halus."
+image: /assets/img/proyek/epoxy-lantai-biru-saluran-air.jpg
 ---
 Lantai epoxy perlu dibuat **anti slip** bila sering terkena air, oli, atau cairan lain, dan di area miring seperti ramp. Permukaan epoxy yang halus umumnya aman saat kering, tetapi bisa licin saat basah. Tekstur anti slip dibuat dengan menaburkan butiran, biasanya pasir silika, di antara lapisan epoxy. Hasilnya permukaan yang lebih mencengkeram, dengan konsekuensi sedikit lebih sulit dibersihkan.
 
@@ -21,9 +22,13 @@ Lantai epoxy perlu dibuat **anti slip** bila sering terkena air, oli, atau caira
 
 Bila lantai Anda selalu kering, seperti gudang barang kering atau ruang kantor, permukaan halus biasanya sudah cukup dan lebih mudah dibersihkan.
 
+{% include foto.html id="epoxy-ramp-parkir-hijau-alur" ket="Ramp parkir yang kami kerjakan: permukaannya dibuat beralur melintang, bukan halus seperti lantai datar di sekitarnya." %}
+
 ## Cara kerja epoxy anti slip
 
 Setelah lapisan epoxy dipasang dan masih basah, butiran ditaburkan merata di atasnya. Setelah mengeras, butiran yang tidak menempel dibersihkan, lalu dilapisi lagi dengan epoxy agar butirannya terkunci. Ukuran butiran dan jumlah lapisan penutup menentukan seberapa kasar hasil akhirnya.
+
+{% include foto.html id="epoxy-lantai-biru-saluran-air" ket="Lantai epoxy biru di ruangan dengan saluran air. Area yang sering basah seperti ini layak dipertimbangkan memakai tekstur anti slip; lapisan di foto ini permukaannya licin mengilap." %}
 
 ## Pilihan tingkat tekstur
 

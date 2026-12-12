@@ -47,6 +47,8 @@ Banyak ruko di Tangerang berlebar 4 sampai 5 meter dengan panjang sekitar 12 sam
 
 Angka ini harga dikali luas. Lantai yang retak, bergelombang, atau masih berlapis keramik dan cat lama butuh persiapan tambahan yang baru bisa dihitung setelah survei. Untuk ukuran lain, pakai kalkulator di halaman harga.
 
+{% include foto.html id="epoxy-lantai-dapur-biru" ket="Lantai dapur usaha yang kami lapisi epoxy biru." %}
+
 ## Mengatur pengerjaan supaya usaha tidak lama tutup
 
 Yang paling sering ditanyakan pemilik toko adalah berapa hari harus tutup. Jawabannya tergantung luas dan kondisi lantai, tapi pola kerjanya biasanya seperti ini:

@@ -9,6 +9,7 @@ faq:
     a: "Area yang sedang dikerjakan harus kosong. Untuk gudang atau pabrik yang tidak bisa dikosongkan sekaligus, pengerjaan bisa dibagi per zona."
   - q: "Apakah ada bau selama pengerjaan?"
     a: "Sebagian produk epoxy berbau saat dipasang. Pastikan ruangan punya sirkulasi udara yang baik dan tanyakan jenis produk yang dipakai bila area dekat ruang kerja atau tempat tinggal."
+image: /assets/img/proyek/epoxy-lantai-biru-batas-beton.jpg
 ---
 Pengerjaan epoxy lantai berjalan dalam tujuh tahap: survei, persiapan permukaan, perbaikan retak dan lubang, pembersihan debu, primer, lapisan utama, lalu masa pengeringan. Urutan ini sama untuk garasi kecil maupun gudang besar. Yang berbeda hanya lamanya tiap tahap dan berapa zona yang dikerjakan.
 
@@ -36,9 +37,13 @@ Retak yang terus melebar karena pergerakan struktur bangunan tidak bisa diselesa
 
 Sisa debu gerinda disapu dan disedot sampai bersih. Debu yang tertinggal menjadi lapisan pemisah antara beton dan epoxy, sehingga daya rekatnya turun. Tahap ini terlihat sepele, tetapi sering menjadi penyebab epoxy mengelupas bila dikerjakan terburu-buru.
 
+{% include foto.html id="epoxy-lantai-biru-batas-beton" ket="Batas antara bagian yang sudah dilapis epoxy dan beton polos yang belum dilapis." %}
+
 ## 5. Lapisan primer
 
 Primer adalah lapisan pertama yang meresap ke pori-pori beton. Fungsinya menjadi pengikat antara beton dan lapisan berikutnya. Primer dipasang tipis dan dibiarkan mengeras sesuai petunjuk produk sebelum lanjut.
+
+{% include foto.html id="epoxy-lantai-biru-muda-batas-pengerjaan" ket="Lantai yang baru dilapis di sebelah area yang belum dikerjakan. Pita pembatas menjaga orang tidak menginjak lapisan basah." %}
 
 ## 6. Lapisan utama
 
@@ -46,11 +51,15 @@ Lapisan utama dipasang sesuai ketebalan yang dipilih: 300, 500, atau 1000 micron
 
 Campuran resin dan pengeras harus memakai perbandingan yang tepat dan dipasang sebelum campurannya mulai mengeras. Karena itu, material dicampur sedikit demi sedikit, tidak sekaligus.
 
+{% include foto.html id="pengerjaan-epoxy-lantai-ruang-luas" ket="Lapisan utama di ruangan luas saat masih basah." %}
+
 ## 7. Masa pengeringan
 
 Area ditutup sampai epoxy cukup keras. Sebagai gambaran umum, epoxy biasanya bisa diinjak setelah sekitar 24 jam dan siap menerima beban berat setelah beberapa hari sampai sekitar satu minggu, tergantung produk, ketebalan, dan suhu ruangan. Jadwal pastinya kami sampaikan sebelum pekerjaan dimulai.
 
 Selama masa ini, hindari menyeret barang, memarkir kendaraan, atau menaruh rak di atas lantai baru.
+
+{% include foto.html id="epoxy-lantai-lorong-biru-muda" ket="Hasil akhir di sebuah lorong panjang setelah lapisan utama selesai." %}
 
 ## Ringkasan per tahap
 

@@ -29,6 +29,8 @@ faq:
 ---
 Epoxy lantai food grade dipakai di dapur produksi, pabrik makanan dan minuman, ruang kemas, dan gudang bahan baku karena permukaannya rapat tanpa nat, tidak menyerap cairan, dan mudah disanitasi. Untuk area dengan troli dan pencucian rutin, kami biasanya menyarankan **500 micron (Rp130.000/m²)**. Area mesin berat dan tumpahan setiap hari lebih aman dengan **1000 micron (Rp190.000/m²)**.
 
+{% include foto.html id="epoxy-lantai-dapur-tirai-plastik" ket="Dapur usaha yang kami lapisi epoxy biru: lantai menyatu tanpa nat sampai ke pinggir dinding." %}
+
 ## Kenapa lantai area makanan butuh perlakuan khusus
 
 Lantai di area produksi makanan tidak cukup sekadar terlihat bersih. Auditor dan tim QC biasanya memperhatikan hal-hal ini:
@@ -37,6 +39,8 @@ Lantai di area produksi makanan tidak cukup sekadar terlihat bersih. Auditor dan
 - **Sudut lantai ke dinding.** Sudut 90° sulit dibersihkan. Banyak auditor meminta pertemuan lantai dan dinding dibuat melengkung (coving) supaya kotoran tidak mengendap. Jika audit Anda mensyaratkannya, sampaikan saat menghubungi kami supaya bisa dibahas sebelum penawaran.
 - **Kemiringan ke saluran.** Lantai yang sering dicuci harus mengalirkan air ke floor drain, bukan menggenang. Kalau kemiringan beton lama tidak cukup, perlu perbaikan dulu sebelum dilapis.
 - **Tahan bahan pembersih.** Sabun, desinfektan, dan cairan sanitasi dipakai setiap hari. Epoxy tahan terhadap sebagian besar bahan pembersih umum.
+
+{% include foto.html id="epoxy-lantai-dapur-abu-kulkas" ket="Dapur berlantai epoxy abu-abu dengan kulkas stainless." %}
 
 ## Batas epoxy yang perlu Anda tahu sebelum memutuskan
 
@@ -48,6 +52,8 @@ Kami lebih suka menyampaikan ini di awal daripada Anda kecewa setelah lantai jad
 
 Untuk titik bermasalah seperti di atas, kami akan beri tahu dan menyarankan pilihan lain, termasuk tidak melapis titik itu dengan epoxy.
 
+{% include foto.html id="epoxy-lantai-lorong-biru-tua" ket="Lorong berlapis epoxy biru tua dengan saluran pembuangan di tengah lantai." %}
+
 ## Pembagian ketebalan dan contoh hitungan
 
 | Ruang | Saran ketebalan | Harga per m² |
@@ -57,6 +63,8 @@ Untuk titik bermasalah seperti di atas, kami akan beri tahu dan menyarankan pili
 | Area mesin, cuci rutin, tumpahan setiap hari | 1000 micron | Rp190.000 |
 
 Contoh: dapur produksi 120 m² dengan 1000 micron = 120 × Rp190.000 = **Rp22.800.000**, belum termasuk pekerjaan sudut dinding, tekstur [anti slip]({{ '/layanan/epoxy-lantai-anti-slip/' | relative_url }}) di area cuci, perbaikan kemiringan lantai, atau pembongkaran keramik lama.
+
+{% include foto.html id="epoxy-lantai-ruang-cuci-biru-muda" %}
 
 ## Persiapan sebelum survei
 

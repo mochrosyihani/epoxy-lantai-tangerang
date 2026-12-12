@@ -9,6 +9,7 @@ faq:
     a: "Self leveling umumnya lebih mahal karena lapisannya lebih tebal dan materialnya lebih banyak. Sistem yang tepat ditentukan oleh beban dan kondisi lantai, bukan oleh harga saja."
   - q: "Apakah self leveling bisa meratakan lantai yang miring?"
     a: "Self leveling meratakan ketidakrataan kecil di permukaan, bukan kemiringan lantai atau beda tinggi yang besar. Lantai yang sangat bergelombang perlu diperbaiki dulu."
+image: /assets/img/proyek/epoxy-lantai-industri-hijau-kuning-pintu.jpg
 ---
 Epoxy coating dan epoxy self leveling sama-sama lapisan epoxy di atas beton. Bedanya ada pada ketebalan dan cara pasang. **Epoxy coating** dipasang tipis dengan roller dan mengikuti bentuk permukaan beton. **Epoxy self leveling** dituang lebih tebal dan diratakan, sehingga hasilnya lebih rata, lebih halus, dan lebih tahan beban. Pilihan di antara keduanya ditentukan oleh beban yang lewat dan seberapa rata lantai yang Anda butuhkan.
 
@@ -32,6 +33,8 @@ Self leveling adalah campuran epoxy yang lebih kental dan dipasang lebih tebal. 
 
 **Batasan:** biaya lebih tinggi, pengerjaan lebih lama, dan permukaan yang halus bisa licin saat basah.
 
+{% include foto.html id="epoxy-lantai-industri-hijau-kuning-pintu" ket="Lantai epoxy hijau dengan jalur kuning di ruang kerja industri. Foto ini sebagai gambaran hasil, bukan contoh salah satu sistem tertentu." %}
+
 ## Perbandingan langsung
 
 | | Epoxy coating | Epoxy self leveling |
@@ -46,6 +49,8 @@ Self leveling adalah campuran epoxy yang lebih kental dan dipasang lebih tebal. 
 ## Hubungannya dengan paket ketebalan kami
 
 Paket kami dibedakan berdasarkan ketebalan lapisan, yaitu 300 micron (Rp90.000/m²), 500 micron (Rp130.000/m²), dan 1000 micron (Rp190.000/m²). Secara umum, ketebalan 300 dan 500 micron masuk kisaran coating. Untuk paket 1000 micron, sistem pemasangan yang paling sesuai kami tentukan setelah melihat kondisi lantai saat survei. Panduan memilih ketebalan ada di artikel [ketebalan epoxy lantai]({% post_url 2026-12-10-ketebalan-epoxy-lantai %}).
+
+{% include foto.html id="epoxy-lantai-bangunan-hangar-abu" ket="Bangunan besar berpintu hangar dengan lantai abu-abu mengilap, dari proyek kami." %}
 
 ## Cara memilih
 

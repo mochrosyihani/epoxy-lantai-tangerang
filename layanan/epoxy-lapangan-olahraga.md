@@ -29,6 +29,8 @@ faq:
 ---
 Epoxy lapangan olahraga dipakai untuk lapangan **futsal, badminton, basket, dan lapangan serbaguna** di sekolah, kantor, perumahan, dan GOR kecil, terutama yang indoor atau beratap. Lapisan epoxy membuat lantai beton rata, tidak berdebu, mudah dibersihkan, dan bisa langsung diberi garis lapangan. Untuk lapangan, kami biasanya memakai **500 micron (Rp130.000/m²)** sebagai lapisan dasar, ditambah tekstur dan garis yang dihitung setelah survei.
 
+{% include foto.html id="epoxy-lapangan-basket-biru-kuning" %}
+
 ## Lapangan seperti apa yang cocok memakai epoxy
 
 - **Lapangan indoor atau beratap.** Di sinilah epoxy paling awet. Tidak terkena sinar matahari langsung dan hujan.
@@ -47,6 +49,8 @@ Kami terus terang soal batasnya: **lapangan terbuka** yang terkena matahari sepa
 
 Angka di atas hanya lapisan dasar. Tekstur permukaan, garis lapangan, dan perbaikan beton (retak, permukaan bergelombang) ditambahkan setelah survei. Ukuran sebenarnya bisa berbeda, jadi hitung luas lapangan Anda sendiri di kalkulator harga.
 
+{% include foto.html id="epoxy-lapangan-indoor-biru-garis-kuning" %}
+
 ## Kapan memilih 1000 micron
 
 Lapangan yang juga dipakai untuk acara dengan panggung, kursi, dan meja berat, atau lapangan yang permukaan betonnya kurang rata, lebih aman dengan **1000 micron (Rp190.000/m²)**. Lapisan lebih tebal lebih tahan goresan kaki kursi dan membantu menutup ketidakrataan kecil.
@@ -59,6 +63,8 @@ Lapangan yang juga dipakai untuk acara dengan panggung, kursi, dan meja berat, a
 4. **Tekstur permukaan** supaya sepatu tidak tergelincir.
 5. **Garis lapangan** setelah lapisan utama kering.
 6. **Masa tunggu** sebelum dipakai bermain. Umumnya beberapa hari, tergantung produk dan suhu. Jadwalnya kami tulis di penawaran.
+
+{% include foto.html id="epoxy-lapangan-indoor-biru-aula" %}
 
 ## Yang perlu dikirim
 

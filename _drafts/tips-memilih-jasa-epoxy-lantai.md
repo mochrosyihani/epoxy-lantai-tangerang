@@ -9,8 +9,11 @@ faq:
     a: "Perbedaan biasanya ada pada ketebalan, mutu material, dan seberapa serius tahap persiapan dikerjakan. Bandingkan penawaran dengan rincian yang sama, bukan hanya harga per m²."
   - q: "Apakah survei perlu sebelum harga final?"
     a: "Sebaiknya ya. Kondisi beton seperti retak, lembap, atau cat lama hanya bisa dipastikan dengan melihat langsung, dan kondisi ini memengaruhi pekerjaan serta biaya."
+image: /assets/img/proyek/epoxy-lantai-gudang-area-palet.jpg
 ---
 Memilih jasa epoxy lantai bukan hanya soal harga per meter. Hasil epoxy sangat ditentukan oleh persiapan beton, ketebalan yang sesuai, dan cara pemasangan. Sepuluh pertanyaan di bawah ini membantu Anda membandingkan penawaran dengan adil dan menghindari lantai yang cepat mengelupas. Kami sarankan Anda menanyakan hal yang sama ke setiap kontraktor, termasuk ke kami.
+
+{% include foto.html id="epoxy-lantai-gudang-area-palet" ket="Minta foto proyek asli dari kontraktor, seperti foto gudang dari pekerjaan kami ini, bukan gambar contoh dari internet." %}
 
 ## 1. Apakah ada survei sebelum harga final?
 

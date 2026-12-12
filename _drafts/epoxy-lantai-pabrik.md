@@ -9,8 +9,11 @@ faq:
     a: "Epoxy tahan terhadap banyak bahan kimia ringan, tetapi ketahanannya berbeda untuk tiap jenis bahan. Sebutkan bahan kimia yang dipakai di pabrik Anda saat survei agar bisa dicek kesesuaiannya."
   - q: "Apakah pengerjaan bisa dilakukan saat pabrik libur?"
     a: "Bisa. Pengerjaan sering dijadwalkan saat libur panjang atau masa perawatan mesin, dan bisa dibagi per zona agar produksi tidak berhenti total."
+image: /assets/img/proyek/epoxy-lantai-industri-hijau-kuning-lengkung.jpg
 ---
 Lantai pabrik di area produksi umumnya memakai epoxy **1000 micron** karena dilewati forklift, menahan mesin, dan dipakai sepanjang hari. Area pendukung seperti kantor, lorong pejalan kaki, dan gudang bahan ringan bisa memakai **300 atau 500 micron** agar biaya lebih efisien. Harga kami di Tangerang Rp190.000/m² untuk 1000 micron, sebelum survei. Artikel ini membahas cara membagi zona, kebutuhan khusus pabrik, dan cara mengatur jadwal pengerjaan.
+
+{% include foto.html id="epoxy-lantai-industri-hijau-kuning-lengkung" %}
 
 ## Kenapa lantai pabrik berbeda dengan gudang?
 
@@ -24,6 +27,8 @@ Gudang terutama menahan roda dan palet. Lantai pabrik menghadapi lebih banyak ha
 
 Karena itu, lantai pabrik jarang cocok memakai satu ketebalan untuk semua area. Perbandingan umumnya ada di artikel [ketebalan epoxy lantai]({% post_url 2026-12-10-ketebalan-epoxy-lantai %}).
 
+{% include foto.html id="epoxy-lantai-industri-hijau-kuning-tangga" ket="Warna berbeda membantu menandai zona, misalnya area di bawah tangga dibedakan dari jalur lewat." %}
+
 ## Membagi pabrik per zona
 
 | Zona | Kondisi umum | Ketebalan yang disarankan |
@@ -35,6 +40,8 @@ Karena itu, lantai pabrik jarang cocok memakai satu ketebalan untuk semua area. 
 
 Pembagian akhir dibuat setelah survei, karena tiap pabrik punya alur kerja yang berbeda.
 
+{% include foto.html id="epoxy-lantai-pabrik-zona-merah-tiang" ket="Zona merah di sekitar tiang dan kandang kawat, dibedakan dari lantai produksi biru muda." %}
+
 ## Kebutuhan khusus di lantai pabrik
 
 ### Marka jalur dan zona
@@ -44,6 +51,8 @@ Warna dan garis bisa dipakai untuk menandai jalur forklift, jalur pejalan kaki, 
 ### Area basah dan licin
 
 Area yang sering terkena air, oli, atau cairan pendingin bisa licin bila permukaannya terlalu halus. Untuk area seperti ini, tanyakan pilihan permukaan bertekstur.
+
+{% include foto.html id="epoxy-lantai-ruang-pompa-pipa" ket="Ruang pompa juga bagian dari pabrik yang sering terlupa: lantainya kami lapisi sampai ke bawah pipa dan katup." %}
 
 ### Bahan kimia
 
@@ -56,6 +65,8 @@ Pabrik makanan, minuman, atau farmasi biasanya punya standar lantai sendiri. Sia
 ### Saluran dan kemiringan
 
 Lantai yang airnya menggenang tidak akan membaik hanya dengan epoxy. Kemiringan dan saluran air perlu dicek, dan bila perlu diperbaiki sebelum dilapisi.
+
+{% include foto.html id="epoxy-lantai-gudang-marka-kuning" %}
 
 ## Mengatur jadwal agar produksi tidak berhenti total
 

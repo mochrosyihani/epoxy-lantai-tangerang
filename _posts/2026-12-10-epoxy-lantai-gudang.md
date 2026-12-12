@@ -10,8 +10,11 @@ faq:
     a: "Sebagai gambaran umum, epoxy biasanya bisa diinjak setelah sekitar 24 jam dan siap menerima beban berat setelah beberapa hari sampai sekitar satu minggu, tergantung produk, ketebalan, dan suhu. Jadwal pastinya disampaikan saat survei."
   - q: "Apakah lantai gudang yang sudah retak bisa langsung di-epoxy?"
     a: "Retak dan lubang perlu ditambal dan diratakan dulu. Epoxy yang dipasang di atas retakan tanpa perbaikan biasanya ikut retak atau cepat terkelupas di titik itu."
+image: /assets/img/proyek/epoxy-lantai-gudang-rak-barang.jpg
 ---
 Epoxy lantai gudang adalah lapisan resin yang dipasang di atas beton agar lantai tidak berdebu, mudah dibersihkan, dan lebih tahan terhadap roda troli serta forklift. Untuk kebanyakan gudang, ketebalan **500 micron** sudah cukup. Gudang dengan forklift berat atau lalu lintas sangat padat sebaiknya memakai **1000 micron**, minimal di jalur utamanya. Di Tangerang, harga kami Rp130.000/m² untuk 500 micron dan Rp190.000/m² untuk 1000 micron, sebelum survei.
+
+{% include foto.html id="epoxy-lantai-gudang-rak-barang" %}
 
 ## Kenapa lantai gudang perlu di-epoxy?
 
@@ -23,6 +26,8 @@ Lantai beton polos punya beberapa masalah yang biasanya makin terasa seiring wak
 - **Cepat aus di jalur padat.** Jalur keluar-masuk barang biasanya rusak lebih dulu.
 
 Lapisan epoxy menutup pori-pori beton, sehingga permukaan menjadi rapat, rata, dan mudah dibersihkan. Lantai juga lebih terang karena memantulkan cahaya lampu.
+
+{% include foto.html id="epoxy-lantai-abu-muda-garis-kuning" %}
 
 ## Memilih ketebalan untuk gudang
 
@@ -46,6 +51,8 @@ Banyak gudang tidak perlu satu ketebalan untuk seluruh area. Jalur forklift dan 
 6. **Lapisan utama.** Epoxy dipasang sesuai ketebalan yang dipilih.
 7. **Masa pengeringan.** Area ditutup sampai epoxy cukup keras untuk dilewati, lalu untuk beban berat.
 
+{% include foto.html id="epoxy-lantai-gudang-zebra-cross" %}
+
 ## Mengatur jadwal agar gudang tetap beroperasi
 
 Bagi pemilik gudang, pertanyaan terbesar biasanya bukan harga, tetapi berapa lama gudang terganggu. Beberapa cara yang umum dipakai:
@@ -56,6 +63,8 @@ Bagi pemilik gudang, pertanyaan terbesar biasanya bukan harga, tetapi berapa lam
 - **Hitung waktu pengeringan sejak awal.** Sebagai gambaran umum, epoxy biasanya bisa diinjak setelah sekitar 24 jam dan siap menerima beban berat setelah beberapa hari sampai sekitar satu minggu. Waktu pastinya tergantung produk, ketebalan, dan suhu ruangan.
 
 Sampaikan jam operasional dan area mana yang paling penting saat survei, supaya urutan pengerjaan bisa disusun dari awal.
+
+{% include foto.html id="epoxy-lantai-gudang-lorong-rak" %}
 
 ## Estimasi biaya epoxy lantai gudang
 

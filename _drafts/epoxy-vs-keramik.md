@@ -9,8 +9,11 @@ faq:
     a: "Bisa dalam kondisi tertentu, bila keramiknya masih menempel kuat dan permukaannya dipersiapkan dengan benar. Keramik yang kopong atau retak perlu dibongkar dulu."
   - q: "Mana yang lebih cocok untuk teras atau area terbuka?"
     a: "Untuk area yang terkena matahari langsung, keramik atau material luar ruangan lain umumnya lebih cocok, karena epoxy bisa menguning dan kusam bila terus terkena sinar UV."
+image: /assets/img/proyek/epoxy-lantai-dapur-batas-keramik.jpg
 ---
 Untuk **gudang, workshop, dan garasi** yang dilewati roda troli, forklift, atau kendaraan, epoxy umumnya lebih cocok karena lapisannya utuh tanpa nat dan tidak ada ubin yang bisa pecah atau lepas. **Keramik** lebih cocok untuk area yang terkena matahari langsung, area dengan beban ringan, atau bila Anda menginginkan motif tertentu. Keduanya punya tempatnya masing-masing.
+
+{% include foto.html id="epoxy-lantai-dapur-batas-keramik" ket="Di foto ini terlihat dua jenis lantai berdampingan: epoxy biru di sudut dapur dan keramik krem di depannya." %}
 
 ## Perbandingan langsung
 

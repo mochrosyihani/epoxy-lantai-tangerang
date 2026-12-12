@@ -9,8 +9,11 @@ faq:
     a: "Garis nat bisa tetap terlihat samar bila hanya dilapisi tipis. Nat perlu diisi dan diratakan dulu, dan lapisan yang lebih tebal membantu menyamarkannya."
   - q: "Mana yang lebih awet, dibongkar atau dilapisi langsung?"
     a: "Bila keramik masih kuat menempel, keduanya bisa awet. Bila ada keramik yang kopong atau retak, membongkar sampai beton lebih aman karena epoxy tidak lebih kuat dari keramik di bawahnya."
+image: /assets/img/proyek/epoxy-lantai-dapur-area-luas.jpg
 ---
 Epoxy **bisa dipasang di atas keramik**, asalkan keramiknya masih menempel kuat, tidak kopong, dan tidak banyak yang retak. Permukaan keramik harus dikasarkan dan nat diratakan dulu. Bila banyak ubin yang kopong atau pecah, keramik sebaiknya **dibongkar sampai beton** sebelum dilapisi epoxy, karena epoxy hanya sekuat lapisan di bawahnya.
+
+{% include foto.html id="epoxy-lantai-dapur-area-luas" ket="Lantai dapur yang kami lapisi epoxy biru, berbatasan dengan keramik krem yang dibiarkan tanpa lapisan." %}
 
 ## Cara mengecek apakah keramik bisa dilapisi
 

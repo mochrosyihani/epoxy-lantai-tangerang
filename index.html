@@ -64,6 +64,16 @@ faq:
   </div>
 </section>
 
+<section>
+  <div class="wrap">
+    <h2>Hasil pekerjaan kami</h2>
+    <div class="foto-strip">
+    {% assign pilih = "epoxy-lantai-gudang-rak-barang,epoxy-lantai-industri-hijau-kuning-lengkung,epoxy-lantai-dapur-biru,epoxy-lantai-lorong-biru-muda,epoxy-lantai-gudang-zebra-cross" | split: "," %}{% for id in pilih %}{% assign f = site.data.foto[id] %}<a href="{{ '/foto-proyek/' | relative_url }}"><img src="{{ '/assets/img/proyek/' | append: id | append: '.jpg' | relative_url }}" alt="{{ f.alt }}" width="{{ f.w }}" height="{{ f.h }}" loading="lazy" decoding="async"></a>{% endfor %}
+    </div>
+    <p>Gudang bermarka, area kerja industri, dapur usaha, sampai lorong. Semua foto asli dari lapangan. <a href="{{ '/foto-proyek/' | relative_url }}">Lihat semua foto proyek</a></p>
+  </div>
+</section>
+
 <section class="beton">
   <div class="wrap">
     <h2>Jenis lantai yang kami kerjakan</h2>

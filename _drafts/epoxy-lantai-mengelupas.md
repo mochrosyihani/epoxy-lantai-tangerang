@@ -9,6 +9,7 @@ faq:
     a: "Bisa bila kerusakannya terbatas dan penyebabnya jelas. Bagian yang lepas dikerok, digerinda, lalu dilapisi ulang. Bila penyebabnya lembap dari bawah, tambalan akan lepas lagi sebelum sumber lembapnya diatasi."
   - q: "Kenapa epoxy menggelembung?"
     a: "Gelembung sering muncul karena uap air atau udara dari dalam beton yang terdorong ke atas saat epoxy mengeras, atau karena beton masih lembap saat dilapisi."
+image: /assets/img/proyek/epoxy-lantai-biru-pipa-undakan.jpg
 ---
 Epoxy lantai mengelupas hampir selalu karena ikatannya dengan beton lemah. Penyebab paling umum adalah **persiapan permukaan yang kurang** (beton tidak digerinda, berdebu, atau berminyak) dan **beton yang lembap**. Penyebab lain antara lain lapisan lama yang tidak diangkat, campuran yang salah, dan beban yang melebihi kemampuan lapisan. Kabar baiknya, sebagian besar penyebab ini bisa dicegah sejak awal.
 
@@ -50,6 +51,8 @@ Perbandingan resin dan pengeras yang tidak tepat, pengadukan yang kurang rata, a
 
 Lapisan tipis yang dilewati forklift dan roda keras setiap hari akan aus dan terangkat lebih cepat. Ketebalan harus sesuai dengan beban terberat. Lihat panduannya di artikel [ketebalan epoxy lantai]({% post_url 2026-12-10-ketebalan-epoxy-lantai %}).
 
+{% include foto.html id="epoxy-lantai-biru-tepi-undakan" ket="Tepi lapisan di sisi lantai yang ditinggikan. Tepi seperti ini perlu dikerjakan rapat supaya tidak menjadi titik awal terkelupas." %}
+
 ## Cara memperbaiki epoxy yang mengelupas
 
 1. **Cari penyebabnya dulu.** Perbaikan tanpa tahu penyebab biasanya hanya bertahan sebentar, terutama bila masalahnya lembap dari bawah.
@@ -57,6 +60,8 @@ Lapisan tipis yang dilewati forklift dan roda keras setiap hari akan aus dan ter
 3. **Gerinda dan bersihkan area itu.** Perlakukan seperti pengerjaan baru: buka pori-pori beton, buang debu, bersihkan minyak.
 4. **Pasang primer dan lapisan baru.** Sambungan dengan lapisan lama dirapikan agar tidak menjadi titik lemah.
 5. **Bila kerusakan luas,** pengangkatan seluruh lapisan dan pengerjaan ulang sering lebih awet dibanding menambal di banyak titik.
+
+{% include foto.html id="epoxy-lantai-biru-pipa-undakan" ket="Tepi, sudut, dan undakan adalah titik yang paling sering mulai terkelupas, jadi bagian ini dikerjakan teliti sampai rapat ke dinding." %}
 
 ## Cara mencegahnya sejak awal
 

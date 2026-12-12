@@ -9,6 +9,7 @@ faq:
     a: "Persiapan permukaan, yaitu menggerinda beton dan membersihkan debu, serta mencampur dan memasang epoxy sebelum campurannya mulai mengeras."
   - q: "Kapan DIY masih masuk akal?"
     a: "Untuk area kecil dengan beban ringan, seperti gudang rumah atau ruang hobi, bila beton dalam kondisi baik dan Anda siap mengikuti petunjuk produk dengan teliti."
+image: /assets/img/proyek/epoxy-lantai-industri-hijau-kuning-lengkung.jpg
 ---
 Mengecat epoxy lantai sendiri **masih masuk akal untuk area kecil dengan beban ringan**, seperti gudang rumah atau ruang hobi, bila beton dalam kondisi baik. Untuk garasi yang dilewati mobil, gudang usaha, dan area luas, **jasa profesional biasanya lebih aman**, karena kegagalan paling sering terjadi di tahap yang sulit dikerjakan sendiri: persiapan beton dan pemasangan campuran yang cepat mengeras.
 
@@ -35,6 +36,8 @@ Bandingkan total semua ini dengan penawaran jasa untuk luas yang sama. Sebagai a
 5. **Lapisan terlalu tipis.** Untuk garasi mobil, lapisan tipis cepat rusak oleh ban.
 6. **Memakai lantai terlalu cepat.** Mobil masuk keesokan harinya sebelum epoxy keras penuh.
 7. **Tidak mengecek kelembapan.** Beton lembap membuat lapisan menggelembung. Cara mengeceknya ada di artikel [lantai beton lembap sebelum di-epoxy]({% post_url 2027-01-13-lantai-beton-lembap-sebelum-epoxy %}).
+
+{% include foto.html id="epoxy-lantai-industri-hijau-kuning-lengkung" ket="Batas warna melengkung yang rapat dan rata seperti ini sulit dibuat tanpa alat dan pengalaman." %}
 
 ## Perbandingan singkat
 

@@ -28,6 +28,8 @@ faq:
 ---
 Epoxy lantai parkir dan basement adalah lapisan resin di atas beton yang membuat area parkir tidak berdebu, noda oli mudah dilap, dan marka jalur bisa dicat langsung di atasnya. Untuk parkir mobil pribadi kami biasanya menyarankan **500 micron (Rp130.000/m²)**, dan **1000 micron (Rp190.000/m²)** di jalur yang paling banyak dilewati roda. Kami mengerjakan parkir gedung kantor, apartemen, ruko, dan parkir dalam di area Tangerang.
 
+{% include foto.html id="epoxy-lantai-parkir-hijau-garis-kuning" %}
+
 ## Masalah yang biasanya muncul di lantai parkir
 
 - **Debu dari beton aus.** Roda yang berputar dan mengerem terus mengikis permukaan. Debunya naik ke mobil dan masuk ke lift.
@@ -58,6 +60,8 @@ Misalnya basement 600 m²: 450 m² petak parkir dengan 500 micron dan 150 m² ja
 
 Ini hitungan contoh, bukan penawaran. Angka sebenarnya bergantung pada kondisi beton yang kami lihat saat survei.
 
+{% include foto.html id="epoxy-ramp-parkir-hijau-alur" %}
+
 ## Cara kami mengerjakan parkir yang masih dipakai
 
 Parkir gedung hampir tidak pernah bisa ditutup berhari-hari. Karena itu pekerjaan kami bagi per zona:
@@ -69,6 +73,8 @@ Parkir gedung hampir tidak pernah bisa ditutup berhari-hari. Karena itu pekerjaa
 5. **Marka dan nomor petak**, jika diminta, setelah lapisan utama kering.
 
 <p class="catatan"><strong>Catatan untuk pengelola gedung:</strong> pekerjaan gerinda berdebu dan bising. Jika gedung punya jam tenang atau aturan kerja malam, sampaikan di awal supaya jadwal kami sesuaikan.</p>
+
+{% include foto.html id="epoxy-lantai-parkir-hijau-petak" %}
 
 ## Yang perlu dikirim agar kami bisa menghitung
 

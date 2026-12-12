@@ -9,12 +9,15 @@ faq:
     a: "Umumnya setelah beberapa hari, bukan keesokan harinya. Ban mobil memberi tekanan dan panas pada lapisan yang belum mengeras penuh. Ikuti jadwal yang diberikan kontraktor."
   - q: "Apakah kipas angin mempercepat pengeringan epoxy?"
     a: "Sirkulasi udara membantu membuang bau, tetapi epoxy mengeras karena reaksi kimia, bukan karena menguap. Kipas yang meniupkan debu justru bisa merusak permukaan yang masih basah."
+image: /assets/img/proyek/epoxy-lantai-lorong-biru-tua.jpg
 ---
 Sebagai gambaran umum, epoxy lantai biasanya **bisa diinjak setelah sekitar 24 jam**, **dilewati kendaraan ringan setelah beberapa hari**, dan **siap menerima beban berat setelah sekitar satu minggu**. Angka ini bukan patokan mati. Produk, ketebalan, suhu, dan kelembapan ruangan bisa membuatnya lebih cepat atau lebih lambat. Artikel ini menjelaskan tiap tahap dan cara mengatur jadwal agar pekerjaan Anda tidak terlalu lama berhenti.
 
 ## Kenapa epoxy perlu waktu untuk keras?
 
 Epoxy tidak mengering seperti cat biasa yang pelarutnya menguap. Epoxy mengeras karena reaksi kimia antara resin dan pengeras. Reaksi ini dimulai begitu keduanya dicampur dan terus berjalan selama beberapa hari. Permukaan bisa terasa kering dalam hitungan jam, tetapi lapisan di bawahnya belum mencapai kekerasan penuh.
+
+{% include foto.html id="epoxy-lantai-lorong-biru-rol" ket="Lorong yang baru saja dilapis; rol masih tergeletak di ujung lantai. Pada tahap ini lantai belum boleh diinjak." %}
 
 ## Tahapan dari basah sampai keras penuh
 
@@ -45,6 +48,8 @@ Lapisan tebal dipasang dalam beberapa lapis. Setiap lapis perlu waktu sebelum la
 ### Jenis produk
 
 Ada produk yang dirancang mengeras lebih cepat dan ada yang lebih lambat. Tanyakan jenis produk yang dipakai bila jadwal Anda sangat ketat.
+
+{% include foto.html id="epoxy-lantai-lorong-biru-tua" ket="Lorong seperti ini biasanya jalur satu-satunya, jadi jadwal pengeringan perlu diatur supaya penghuni tetap bisa lewat." %}
 
 ## Cara mengatur jadwal agar operasional tidak berhenti total
 

@@ -9,6 +9,7 @@ faq:
     a: "Bisa, dan cukup sering. Epoxy dipakai sebagai lapisan dasar dan lapisan utama, lalu polyurethane dipakai sebagai lapisan atas untuk menambah ketahanan gores dan sinar UV."
   - q: "Apakah polyurethane cocok untuk area terbuka?"
     a: "Jenis polyurethane tertentu (alifatik) umumnya lebih tahan sinar UV dibanding epoxy, sehingga lebih cocok sebagai lapisan atas di area yang terkena cahaya matahari."
+image: /assets/img/proyek/epoxy-lantai-gudang-pintu-samping.jpg
 ---
 Epoxy dan polyurethane (PU) sama-sama lapisan resin untuk lantai, tetapi sifatnya berbeda. **Epoxy** lebih keras dan sangat baik menempel di beton, sehingga cocok sebagai lapisan dasar dan lapisan utama. **Polyurethane** lebih lentur dan umumnya lebih tahan goresan permukaan serta sinar matahari. Karena itu, keduanya sering dipakai bersama: epoxy di bawah, polyurethane sebagai lapisan atas.
 
@@ -27,6 +28,8 @@ Epoxy dan polyurethane (PU) sama-sama lapisan resin untuk lantai, tetapi sifatny
 
 Setiap produk punya sifat masing-masing. Tabel di atas adalah gambaran umum, dan data teknis produk tetap menjadi acuan utama.
 
+{% include foto.html id="epoxy-lantai-gudang-pintu-samping" ket="Lantai gudang di dalam ruangan seperti ini umumnya cukup dengan epoxy saja." %}
+
 ## Kapan epoxy saja sudah cukup
 
 - Gudang, pabrik, dan garasi di dalam ruangan, jauh dari sinar matahari langsung.
@@ -34,6 +37,8 @@ Setiap produk punya sifat masing-masing. Tabel di atas adalah gambaran umum, dan
 - Anggaran yang ingin efisien.
 
 Untuk kebanyakan gudang dan garasi di dalam bangunan, sistem epoxy dengan ketebalan yang sesuai sudah memadai. Panduan ketebalan ada di artikel [ketebalan epoxy lantai]({% post_url 2026-12-10-ketebalan-epoxy-lantai %}).
+
+{% include foto.html id="lantai-selasar-abu-tua-saluran" ket="Selasar semi terbuka yang terkena cahaya dan percikan hujan dari samping. Untuk area seperti ini, jenis lapisan kami tentukan saat survei." %}
 
 ## Kapan polyurethane layak dipertimbangkan
 

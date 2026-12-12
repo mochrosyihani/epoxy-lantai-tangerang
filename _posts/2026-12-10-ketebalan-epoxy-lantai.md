@@ -10,6 +10,7 @@ faq:
     a: "Tidak selalu. Lapisan lebih tebal lebih tahan beban dan benturan, tetapi biayanya lebih tinggi. Ketebalan yang tepat adalah yang sesuai dengan beban terberat di atas lantai Anda."
   - q: "Bisakah ketebalan ditentukan tanpa survei?"
     a: "Estimasi awal bisa dibuat dari foto dan cerita penggunaan lantai. Kondisi beton yang sebenarnya, seperti retak, lembap, atau bergelombang, tetap perlu dicek saat survei."
+image: /assets/img/proyek/epoxy-lantai-gudang-jalur-hijau.jpg
 ---
 Ketebalan epoxy lantai dipilih berdasarkan beban terberat yang akan lewat di atasnya. Secara singkat: **300 micron** untuk garasi rumah dan ruang simpan, **500 micron** untuk gudang dan workshop dengan troli atau forklift ringan, dan **1000 micron** untuk pabrik atau area produksi dengan beban berat. Artikel ini menjelaskan cara memilihnya, kapan perlu naik ke lapisan yang lebih tebal, dan contoh hitungan biayanya.
 
@@ -54,6 +55,8 @@ Lantai yang dilewati puluhan kali sehari akan aus lebih cepat dibanding lantai y
 ### 4. Cek kondisi beton
 
 Lantai beton yang bergelombang atau banyak lubang kecil kadang perlu lapisan lebih tebal agar hasil akhirnya rata. Kondisi ini hanya bisa dipastikan saat survei.
+
+{% include foto.html id="epoxy-lantai-gudang-jalur-hijau" ket="Lantai gudang dengan troli dan palet seperti ini termasuk lalu lintas sedang sampai berat. Foto tidak menunjukkan ketebalannya; ketebalan selalu ditentukan setelah survei." %}
 
 ## Rekomendasi per jenis ruangan
 
